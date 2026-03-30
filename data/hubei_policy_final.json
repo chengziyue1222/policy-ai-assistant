@@ -1,0 +1,2265 @@
+[
+  {
+    "title": "危险废物跨省转移审批",
+    "content": "事项名称：危险废物跨省转移审批；办理类型：行政许可；适用对象：企业/个人；申请条件：申请单位须为依法设立的危险废物产生单位；拟转移危险废物属于国家危险废物名录或经鉴别认定；转移去向单位须持有相应危险废物经营许可证；申请单位应制定危险废物管理计划并报主管部门；须核实接收地省级生态环境部门已批准接收；申请材料：无；办理流程：无；法律依据：《中华人民共和国固体废物污染环境防治法》第八十二条；《危险废物转移管理办法》（生态环境部令第23号）；《湖北省固体废物污染环境防治条例》；受理机构：湖北省生态环境厅相关处室",
+    "item_type": "行政许可",
+    "impl_code": "11420000MB18032518200011605100001",
+    "accept_org": "湖北省生态环境厅相关处室",
+    "level": "省级",
+    "subject_type": "法人/其他组织",
+    "right_source": "依申请",
+    "legal_time": "20个工作日",
+    "promise_time": "15个工作日",
+    "is_online": "是",
+    "handle_form": "网上办理/窗口办理",
+    "is_free": "是",
+    "fee_desc": "无",
+    "handle_location": "湖北省政务服务大厅生态环境厅窗口",
+    "handle_time": "周一至周五 9:00-12:00 14:00-17:00",
+    "contact": "027-87167000",
+    "service_target": "企业/个人",
+    "conditions": [
+      "申请单位须为依法设立的危险废物产生单位",
+      "拟转移危险废物属于国家危险废物名录或经鉴别认定",
+      "转移去向单位须持有相应危险废物经营许可证",
+      "申请单位应制定危险废物管理计划并报主管部门",
+      "须核实接收地省级生态环境部门已批准接收"
+    ],
+    "process": [
+      {
+        "step": 1,
+        "name": "无",
+        "handler": "无",
+        "time_limit": "无",
+        "review_std": "无",
+        "result": "无"
+      }
+    ],
+    "materials": [
+      {
+        "name": "无",
+        "type": "无",
+        "required": true,
+        "original": "无"
+      }
+    ],
+    "legal_basis": [
+      "《中华人民共和国固体废物污染环境防治法》第八十二条",
+      "《危险废物转移管理办法》（生态环境部令第23号）",
+      "《湖北省固体废物污染环境防治条例》"
+    ],
+    "support_logistics": "否",
+    "support_online_pay": "是",
+    "support_appointment": "是",
+    "support_mobile": "是",
+    "approval_result_type": "固废管理决定书",
+    "common_handle_scope": "湖北省范围内",
+    "is_annual_review": "否",
+    "category": "固废管理",
+    "tags": [
+      "固废管理",
+      "废物跨省转移审批"
+    ],
+    "difficulty": "复杂",
+    "target_user": "企业/个人",
+    "keywords": [
+      "废物跨省转移审批"
+    ],
+    "dept_code": "11420000MB18032518",
+    "dept_name": "湖北省生态环境厅"
+  },
+  {
+    "title": "放射性同位素转让审批",
+    "content": "事项名称：放射性同位素转让审批；办理类型：行政许可；适用对象：企业/个人；申请条件：转让双方均须持有有效辐射安全许可证；转让的放射性同位素种类和数量须在许可证允许范围内；转让须符合国家有关放射性同位素管理规定；申请材料：无；办理流程：无；法律依据：《放射性同位素与射线装置安全和防护条例》（国务院令第449号）；《放射性同位素与射线装置安全许可管理办法》；受理机构：湖北省生态环境厅相关处室",
+    "item_type": "行政许可",
+    "impl_code": "11420000MB18032518200011601300002",
+    "accept_org": "湖北省生态环境厅相关处室",
+    "level": "省级",
+    "subject_type": "法人/其他组织",
+    "right_source": "依申请",
+    "legal_time": "20个工作日",
+    "promise_time": "15个工作日",
+    "is_online": "是",
+    "handle_form": "网上办理/窗口办理",
+    "is_free": "是",
+    "fee_desc": "无",
+    "handle_location": "湖北省政务服务大厅生态环境厅窗口",
+    "handle_time": "周一至周五 9:00-12:00 14:00-17:00",
+    "contact": "027-87167000",
+    "service_target": "企业/个人",
+    "conditions": [
+      "转让双方均须持有有效辐射安全许可证",
+      "转让的放射性同位素种类和数量须在许可证允许范围内",
+      "转让须符合国家有关放射性同位素管理规定"
+    ],
+    "process": [
+      {
+        "step": 1,
+        "name": "无",
+        "handler": "无",
+        "time_limit": "无",
+        "review_std": "无",
+        "result": "无"
+      }
+    ],
+    "materials": [
+      {
+        "name": "无",
+        "type": "无",
+        "required": true,
+        "original": "无"
+      }
+    ],
+    "legal_basis": [
+      "《放射性同位素与射线装置安全和防护条例》（国务院令第449号）",
+      "《放射性同位素与射线装置安全许可管理办法》"
+    ],
+    "support_logistics": "否",
+    "support_online_pay": "是",
+    "support_appointment": "是",
+    "support_mobile": "是",
+    "approval_result_type": "辐射安全决定书",
+    "common_handle_scope": "湖北省范围内",
+    "is_annual_review": "否",
+    "category": "辐射安全",
+    "tags": [
+      "辐射安全",
+      "性同位素转让审批"
+    ],
+    "difficulty": "复杂",
+    "target_user": "企业/个人",
+    "keywords": [
+      "性同位素转让审批"
+    ],
+    "dept_code": "11420000MB18032518",
+    "dept_name": "湖北省生态环境厅"
+  },
+  {
+    "title": "放射源异地使用备案",
+    "content": "事项名称：放射源异地使用备案；办理类型：行政备案；适用对象：企业/个人；申请条件：无；申请材料：无；办理流程：无；法律依据：无；受理机构：湖北省生态环境厅相关处室",
+    "item_type": "行政备案",
+    "impl_code": "11420000MB180325182421016003W0001",
+    "accept_org": "湖北省生态环境厅相关处室",
+    "level": "省级",
+    "subject_type": "法人/其他组织",
+    "right_source": "依申请",
+    "legal_time": "20个工作日",
+    "promise_time": "15个工作日",
+    "is_online": "是",
+    "handle_form": "网上办理/窗口办理",
+    "is_free": "是",
+    "fee_desc": "无",
+    "handle_location": "湖北省政务服务大厅生态环境厅窗口",
+    "handle_time": "周一至周五 9:00-12:00 14:00-17:00",
+    "contact": "027-87167000",
+    "service_target": "企业/个人",
+    "conditions": [
+      "无"
+    ],
+    "process": [
+      {
+        "step": 1,
+        "name": "无",
+        "handler": "无",
+        "time_limit": "无",
+        "review_std": "无",
+        "result": "无"
+      }
+    ],
+    "materials": [
+      {
+        "name": "无",
+        "type": "无",
+        "required": true,
+        "original": "无"
+      }
+    ],
+    "legal_basis": [
+      "无"
+    ],
+    "support_logistics": "否",
+    "support_online_pay": "是",
+    "support_appointment": "是",
+    "support_mobile": "是",
+    "approval_result_type": "备案类决定书",
+    "common_handle_scope": "湖北省范围内",
+    "is_annual_review": "否",
+    "category": "备案类",
+    "tags": [
+      "备案类",
+      "射源异地使用备案"
+    ],
+    "difficulty": "简单",
+    "target_user": "企业/个人",
+    "keywords": [
+      "射源异地使用备案"
+    ],
+    "dept_code": "11420000MB18032518",
+    "dept_name": "湖北省生态环境厅"
+  },
+  {
+    "title": "放射性同位素转让审批",
+    "content": "事项名称：放射性同位素转让审批；办理类型：行政许可；适用对象：企业/个人；申请条件：转让双方均须持有有效辐射安全许可证；转让的放射性同位素种类和数量须在许可证允许范围内；转让须符合国家有关放射性同位素管理规定；申请材料：无；办理流程：无；法律依据：《放射性同位素与射线装置安全和防护条例》（国务院令第449号）；《放射性同位素与射线装置安全许可管理办法》；受理机构：湖北省生态环境厅相关处室",
+    "item_type": "行政许可",
+    "impl_code": "11420000MB18032518200011601300003",
+    "accept_org": "湖北省生态环境厅相关处室",
+    "level": "省级",
+    "subject_type": "法人/其他组织",
+    "right_source": "依申请",
+    "legal_time": "20个工作日",
+    "promise_time": "15个工作日",
+    "is_online": "是",
+    "handle_form": "网上办理/窗口办理",
+    "is_free": "是",
+    "fee_desc": "无",
+    "handle_location": "湖北省政务服务大厅生态环境厅窗口",
+    "handle_time": "周一至周五 9:00-12:00 14:00-17:00",
+    "contact": "027-87167000",
+    "service_target": "企业/个人",
+    "conditions": [
+      "转让双方均须持有有效辐射安全许可证",
+      "转让的放射性同位素种类和数量须在许可证允许范围内",
+      "转让须符合国家有关放射性同位素管理规定"
+    ],
+    "process": [
+      {
+        "step": 1,
+        "name": "无",
+        "handler": "无",
+        "time_limit": "无",
+        "review_std": "无",
+        "result": "无"
+      }
+    ],
+    "materials": [
+      {
+        "name": "无",
+        "type": "无",
+        "required": true,
+        "original": "无"
+      }
+    ],
+    "legal_basis": [
+      "《放射性同位素与射线装置安全和防护条例》（国务院令第449号）",
+      "《放射性同位素与射线装置安全许可管理办法》"
+    ],
+    "support_logistics": "否",
+    "support_online_pay": "是",
+    "support_appointment": "是",
+    "support_mobile": "是",
+    "approval_result_type": "辐射安全决定书",
+    "common_handle_scope": "湖北省范围内",
+    "is_annual_review": "否",
+    "category": "辐射安全",
+    "tags": [
+      "辐射安全",
+      "性同位素转让审批"
+    ],
+    "difficulty": "复杂",
+    "target_user": "企业/个人",
+    "keywords": [
+      "性同位素转让审批"
+    ],
+    "dept_code": "11420000MB18032518",
+    "dept_name": "湖北省生态环境厅"
+  },
+  {
+    "title": "辐射安全许可",
+    "content": "事项名称：辐射安全许可；办理类型：行政许可；适用对象：企业/个人；申请条件：有与辐射工作相适应的场所、设施和设备；有专职或兼职的辐射安全与防护专业技术人员；有健全的安全操作规程和规章制度；配备必要的防护用品和监测仪器；有完善的辐射事故应急处理措施；申请材料：无；办理流程：无；法律依据：《中华人民共和国放射性污染防治法》；《放射性同位素与射线装置安全和防护条例》（国务院令第449号）；《放射性同位素与射线装置安全许可管理办法》（原环保部令第31号）；受理机构：湖北省生态环境厅相关处室",
+    "item_type": "行政许可",
+    "impl_code": "11420000MB18032518200011601500005",
+    "accept_org": "湖北省生态环境厅相关处室",
+    "level": "省级",
+    "subject_type": "法人/其他组织",
+    "right_source": "依申请",
+    "legal_time": "20个工作日",
+    "promise_time": "15个工作日",
+    "is_online": "是",
+    "handle_form": "网上办理/窗口办理",
+    "is_free": "是",
+    "fee_desc": "无",
+    "handle_location": "湖北省政务服务大厅生态环境厅窗口",
+    "handle_time": "周一至周五 9:00-12:00 14:00-17:00",
+    "contact": "027-87167000",
+    "service_target": "企业/个人",
+    "conditions": [
+      "有与辐射工作相适应的场所、设施和设备",
+      "有专职或兼职的辐射安全与防护专业技术人员",
+      "有健全的安全操作规程和规章制度",
+      "配备必要的防护用品和监测仪器",
+      "有完善的辐射事故应急处理措施"
+    ],
+    "process": [
+      {
+        "step": 1,
+        "name": "无",
+        "handler": "无",
+        "time_limit": "无",
+        "review_std": "无",
+        "result": "无"
+      }
+    ],
+    "materials": [
+      {
+        "name": "无",
+        "type": "无",
+        "required": true,
+        "original": "无"
+      }
+    ],
+    "legal_basis": [
+      "《中华人民共和国放射性污染防治法》",
+      "《放射性同位素与射线装置安全和防护条例》（国务院令第449号）",
+      "《放射性同位素与射线装置安全许可管理办法》（原环保部令第31号）"
+    ],
+    "support_logistics": "否",
+    "support_online_pay": "是",
+    "support_appointment": "是",
+    "support_mobile": "是",
+    "approval_result_type": "辐射安全决定书",
+    "common_handle_scope": "湖北省范围内",
+    "is_annual_review": "否",
+    "category": "辐射安全",
+    "tags": [
+      "辐射安全",
+      "辐射安全许可"
+    ],
+    "difficulty": "复杂",
+    "target_user": "企业/个人",
+    "keywords": [
+      "辐射安全许可"
+    ],
+    "dept_code": "11420000MB18032518",
+    "dept_name": "湖北省生态环境厅"
+  },
+  {
+    "title": "废旧放射源收贮备案",
+    "content": "事项名称：废旧放射源收贮备案；办理类型：行政备案；适用对象：企业/个人；申请条件：无；申请材料：无；办理流程：无；法律依据：无；受理机构：湖北省生态环境厅相关处室",
+    "item_type": "行政备案",
+    "impl_code": "11420000MB180325182421016005W0001",
+    "accept_org": "湖北省生态环境厅相关处室",
+    "level": "省级",
+    "subject_type": "法人/其他组织",
+    "right_source": "依申请",
+    "legal_time": "20个工作日",
+    "promise_time": "15个工作日",
+    "is_online": "是",
+    "handle_form": "网上办理/窗口办理",
+    "is_free": "是",
+    "fee_desc": "无",
+    "handle_location": "湖北省政务服务大厅生态环境厅窗口",
+    "handle_time": "周一至周五 9:00-12:00 14:00-17:00",
+    "contact": "027-87167000",
+    "service_target": "企业/个人",
+    "conditions": [
+      "无"
+    ],
+    "process": [
+      {
+        "step": 1,
+        "name": "无",
+        "handler": "无",
+        "time_limit": "无",
+        "review_std": "无",
+        "result": "无"
+      }
+    ],
+    "materials": [
+      {
+        "name": "无",
+        "type": "无",
+        "required": true,
+        "original": "无"
+      }
+    ],
+    "legal_basis": [
+      "无"
+    ],
+    "support_logistics": "否",
+    "support_online_pay": "是",
+    "support_appointment": "是",
+    "support_mobile": "是",
+    "approval_result_type": "备案类决定书",
+    "common_handle_scope": "湖北省范围内",
+    "is_annual_review": "否",
+    "category": "备案类",
+    "tags": [
+      "备案类",
+      "旧放射源收贮备案"
+    ],
+    "difficulty": "简单",
+    "target_user": "企业/个人",
+    "keywords": [
+      "旧放射源收贮备案"
+    ],
+    "dept_code": "11420000MB18032518",
+    "dept_name": "湖北省生态环境厅"
+  },
+  {
+    "title": "辐射安全许可",
+    "content": "事项名称：辐射安全许可；办理类型：行政许可；适用对象：企业/个人；申请条件：有与辐射工作相适应的场所、设施和设备；有专职或兼职的辐射安全与防护专业技术人员；有健全的安全操作规程和规章制度；配备必要的防护用品和监测仪器；有完善的辐射事故应急处理措施；申请材料：无；办理流程：无；法律依据：《中华人民共和国放射性污染防治法》；《放射性同位素与射线装置安全和防护条例》（国务院令第449号）；《放射性同位素与射线装置安全许可管理办法》（原环保部令第31号）；受理机构：湖北省生态环境厅相关处室",
+    "item_type": "行政许可",
+    "impl_code": "11420000MB18032518200011601500004",
+    "accept_org": "湖北省生态环境厅相关处室",
+    "level": "省级",
+    "subject_type": "法人/其他组织",
+    "right_source": "依申请",
+    "legal_time": "20个工作日",
+    "promise_time": "15个工作日",
+    "is_online": "是",
+    "handle_form": "网上办理/窗口办理",
+    "is_free": "是",
+    "fee_desc": "无",
+    "handle_location": "湖北省政务服务大厅生态环境厅窗口",
+    "handle_time": "周一至周五 9:00-12:00 14:00-17:00",
+    "contact": "027-87167000",
+    "service_target": "企业/个人",
+    "conditions": [
+      "有与辐射工作相适应的场所、设施和设备",
+      "有专职或兼职的辐射安全与防护专业技术人员",
+      "有健全的安全操作规程和规章制度",
+      "配备必要的防护用品和监测仪器",
+      "有完善的辐射事故应急处理措施"
+    ],
+    "process": [
+      {
+        "step": 1,
+        "name": "无",
+        "handler": "无",
+        "time_limit": "无",
+        "review_std": "无",
+        "result": "无"
+      }
+    ],
+    "materials": [
+      {
+        "name": "无",
+        "type": "无",
+        "required": true,
+        "original": "无"
+      }
+    ],
+    "legal_basis": [
+      "《中华人民共和国放射性污染防治法》",
+      "《放射性同位素与射线装置安全和防护条例》（国务院令第449号）",
+      "《放射性同位素与射线装置安全许可管理办法》（原环保部令第31号）"
+    ],
+    "support_logistics": "否",
+    "support_online_pay": "是",
+    "support_appointment": "是",
+    "support_mobile": "是",
+    "approval_result_type": "辐射安全决定书",
+    "common_handle_scope": "湖北省范围内",
+    "is_annual_review": "否",
+    "category": "辐射安全",
+    "tags": [
+      "辐射安全",
+      "辐射安全许可"
+    ],
+    "difficulty": "复杂",
+    "target_user": "企业/个人",
+    "keywords": [
+      "辐射安全许可"
+    ],
+    "dept_code": "11420000MB18032518",
+    "dept_name": "湖北省生态环境厅"
+  },
+  {
+    "title": "危险废物经营许可",
+    "content": "事项名称：危险废物经营许可；办理类型：行政许可；适用对象：企业；申请条件：有3名以上环境工程或相关专业中级职称以上技术人员；有符合危险货物运输管理规定的运输工具；有符合环境保护标准的包装工具及临时存放设施；有符合国家标准的危险废物处置设施设备；经营场所依法登记注册且符合规划要求；申请材料：无；办理流程：无；法律依据：《中华人民共和国固体废物污染环境防治法》；《危险废物经营许可证管理办法》（国务院令第408号）；《湖北省固体废物污染环境防治条例》；受理机构：湖北省生态环境厅相关处室",
+    "item_type": "行政许可",
+    "impl_code": "11420000MB18032518200011600700001",
+    "accept_org": "湖北省生态环境厅相关处室",
+    "level": "省级",
+    "subject_type": "法人/其他组织",
+    "right_source": "依申请",
+    "legal_time": "20个工作日",
+    "promise_time": "15个工作日",
+    "is_online": "是",
+    "handle_form": "网上办理/窗口办理",
+    "is_free": "是",
+    "fee_desc": "无",
+    "handle_location": "湖北省政务服务大厅生态环境厅窗口",
+    "handle_time": "周一至周五 9:00-12:00 14:00-17:00",
+    "contact": "027-87167000",
+    "service_target": "企业",
+    "conditions": [
+      "有3名以上环境工程或相关专业中级职称以上技术人员",
+      "有符合危险货物运输管理规定的运输工具",
+      "有符合环境保护标准的包装工具及临时存放设施",
+      "有符合国家标准的危险废物处置设施设备",
+      "经营场所依法登记注册且符合规划要求"
+    ],
+    "process": [
+      {
+        "step": 1,
+        "name": "无",
+        "handler": "无",
+        "time_limit": "无",
+        "review_std": "无",
+        "result": "无"
+      }
+    ],
+    "materials": [
+      {
+        "name": "无",
+        "type": "无",
+        "required": true,
+        "original": "无"
+      }
+    ],
+    "legal_basis": [
+      "《中华人民共和国固体废物污染环境防治法》",
+      "《危险废物经营许可证管理办法》（国务院令第408号）",
+      "《湖北省固体废物污染环境防治条例》"
+    ],
+    "support_logistics": "否",
+    "support_online_pay": "是",
+    "support_appointment": "是",
+    "support_mobile": "是",
+    "approval_result_type": "固废管理决定书",
+    "common_handle_scope": "湖北省范围内",
+    "is_annual_review": "否",
+    "category": "固废管理",
+    "tags": [
+      "固废管理",
+      "危险废物经营许可"
+    ],
+    "difficulty": "复杂",
+    "target_user": "企业",
+    "keywords": [
+      "危险废物经营许可"
+    ],
+    "dept_code": "11420000MB18032518",
+    "dept_name": "湖北省生态环境厅"
+  },
+  {
+    "title": "辐射安全许可",
+    "content": "事项名称：辐射安全许可；办理类型：行政许可；适用对象：企业/个人；申请条件：有与辐射工作相适应的场所、设施和设备；有专职或兼职的辐射安全与防护专业技术人员；有健全的安全操作规程和规章制度；配备必要的防护用品和监测仪器；有完善的辐射事故应急处理措施；申请材料：无；办理流程：无；法律依据：《中华人民共和国放射性污染防治法》；《放射性同位素与射线装置安全和防护条例》（国务院令第449号）；《放射性同位素与射线装置安全许可管理办法》（原环保部令第31号）；受理机构：湖北省生态环境厅相关处室",
+    "item_type": "行政许可",
+    "impl_code": "11420000MB18032518200011601500002",
+    "accept_org": "湖北省生态环境厅相关处室",
+    "level": "省级",
+    "subject_type": "法人/其他组织",
+    "right_source": "依申请",
+    "legal_time": "20个工作日",
+    "promise_time": "15个工作日",
+    "is_online": "是",
+    "handle_form": "网上办理/窗口办理",
+    "is_free": "是",
+    "fee_desc": "无",
+    "handle_location": "湖北省政务服务大厅生态环境厅窗口",
+    "handle_time": "周一至周五 9:00-12:00 14:00-17:00",
+    "contact": "027-87167000",
+    "service_target": "企业/个人",
+    "conditions": [
+      "有与辐射工作相适应的场所、设施和设备",
+      "有专职或兼职的辐射安全与防护专业技术人员",
+      "有健全的安全操作规程和规章制度",
+      "配备必要的防护用品和监测仪器",
+      "有完善的辐射事故应急处理措施"
+    ],
+    "process": [
+      {
+        "step": 1,
+        "name": "无",
+        "handler": "无",
+        "time_limit": "无",
+        "review_std": "无",
+        "result": "无"
+      }
+    ],
+    "materials": [
+      {
+        "name": "无",
+        "type": "无",
+        "required": true,
+        "original": "无"
+      }
+    ],
+    "legal_basis": [
+      "《中华人民共和国放射性污染防治法》",
+      "《放射性同位素与射线装置安全和防护条例》（国务院令第449号）",
+      "《放射性同位素与射线装置安全许可管理办法》（原环保部令第31号）"
+    ],
+    "support_logistics": "否",
+    "support_online_pay": "是",
+    "support_appointment": "是",
+    "support_mobile": "是",
+    "approval_result_type": "辐射安全决定书",
+    "common_handle_scope": "湖北省范围内",
+    "is_annual_review": "否",
+    "category": "辐射安全",
+    "tags": [
+      "辐射安全",
+      "辐射安全许可"
+    ],
+    "difficulty": "复杂",
+    "target_user": "企业/个人",
+    "keywords": [
+      "辐射安全许可"
+    ],
+    "dept_code": "11420000MB18032518",
+    "dept_name": "湖北省生态环境厅"
+  },
+  {
+    "title": "辐射安全许可",
+    "content": "事项名称：辐射安全许可；办理类型：行政许可；适用对象：企业/个人；申请条件：有与辐射工作相适应的场所、设施和设备；有专职或兼职的辐射安全与防护专业技术人员；有健全的安全操作规程和规章制度；配备必要的防护用品和监测仪器；有完善的辐射事故应急处理措施；申请材料：无；办理流程：无；法律依据：《中华人民共和国放射性污染防治法》；《放射性同位素与射线装置安全和防护条例》（国务院令第449号）；《放射性同位素与射线装置安全许可管理办法》（原环保部令第31号）；受理机构：湖北省生态环境厅相关处室",
+    "item_type": "行政许可",
+    "impl_code": "11420000MB18032518200011601500006",
+    "accept_org": "湖北省生态环境厅相关处室",
+    "level": "省级",
+    "subject_type": "法人/其他组织",
+    "right_source": "依申请",
+    "legal_time": "20个工作日",
+    "promise_time": "15个工作日",
+    "is_online": "是",
+    "handle_form": "网上办理/窗口办理",
+    "is_free": "是",
+    "fee_desc": "无",
+    "handle_location": "湖北省政务服务大厅生态环境厅窗口",
+    "handle_time": "周一至周五 9:00-12:00 14:00-17:00",
+    "contact": "027-87167000",
+    "service_target": "企业/个人",
+    "conditions": [
+      "有与辐射工作相适应的场所、设施和设备",
+      "有专职或兼职的辐射安全与防护专业技术人员",
+      "有健全的安全操作规程和规章制度",
+      "配备必要的防护用品和监测仪器",
+      "有完善的辐射事故应急处理措施"
+    ],
+    "process": [
+      {
+        "step": 1,
+        "name": "无",
+        "handler": "无",
+        "time_limit": "无",
+        "review_std": "无",
+        "result": "无"
+      }
+    ],
+    "materials": [
+      {
+        "name": "无",
+        "type": "无",
+        "required": true,
+        "original": "无"
+      }
+    ],
+    "legal_basis": [
+      "《中华人民共和国放射性污染防治法》",
+      "《放射性同位素与射线装置安全和防护条例》（国务院令第449号）",
+      "《放射性同位素与射线装置安全许可管理办法》（原环保部令第31号）"
+    ],
+    "support_logistics": "否",
+    "support_online_pay": "是",
+    "support_appointment": "是",
+    "support_mobile": "是",
+    "approval_result_type": "辐射安全决定书",
+    "common_handle_scope": "湖北省范围内",
+    "is_annual_review": "否",
+    "category": "辐射安全",
+    "tags": [
+      "辐射安全",
+      "辐射安全许可"
+    ],
+    "difficulty": "复杂",
+    "target_user": "企业/个人",
+    "keywords": [
+      "辐射安全许可"
+    ],
+    "dept_code": "11420000MB18032518",
+    "dept_name": "湖北省生态环境厅"
+  },
+  {
+    "title": "射线装置、放射源或者非密封放射性物质豁免备案证明",
+    "content": "事项名称：射线装置、放射源或者非密封放射性物质豁免备案证明；办理类型：行政许可；适用对象：企业/个人；申请条件：无；申请材料：无；办理流程：无；法律依据：无；受理机构：湖北省生态环境厅相关处室",
+    "item_type": "行政许可",
+    "impl_code": "11420000MB18032518200071601000001",
+    "accept_org": "湖北省生态环境厅相关处室",
+    "level": "省级",
+    "subject_type": "法人/其他组织",
+    "right_source": "依申请",
+    "legal_time": "20个工作日",
+    "promise_time": "15个工作日",
+    "is_online": "是",
+    "handle_form": "网上办理/窗口办理",
+    "is_free": "是",
+    "fee_desc": "无",
+    "handle_location": "湖北省政务服务大厅生态环境厅窗口",
+    "handle_time": "周一至周五 9:00-12:00 14:00-17:00",
+    "contact": "027-87167000",
+    "service_target": "企业/个人",
+    "conditions": [
+      "无"
+    ],
+    "process": [
+      {
+        "step": 1,
+        "name": "无",
+        "handler": "无",
+        "time_limit": "无",
+        "review_std": "无",
+        "result": "无"
+      }
+    ],
+    "materials": [
+      {
+        "name": "无",
+        "type": "无",
+        "required": true,
+        "original": "无"
+      }
+    ],
+    "legal_basis": [
+      "无"
+    ],
+    "support_logistics": "否",
+    "support_online_pay": "是",
+    "support_appointment": "是",
+    "support_mobile": "是",
+    "approval_result_type": "辐射安全决定书",
+    "common_handle_scope": "湖北省范围内",
+    "is_annual_review": "否",
+    "category": "辐射安全",
+    "tags": [
+      "辐射安全",
+      "射性物质豁免备案"
+    ],
+    "difficulty": "简单",
+    "target_user": "企业/个人",
+    "keywords": [
+      "射性物质豁免备案"
+    ],
+    "dept_code": "11420000MB18032518",
+    "dept_name": "湖北省生态环境厅"
+  },
+  {
+    "title": "危险废物经营许可",
+    "content": "事项名称：危险废物经营许可；办理类型：行政许可；适用对象：企业；申请条件：有3名以上环境工程或相关专业中级职称以上技术人员；有符合危险货物运输管理规定的运输工具；有符合环境保护标准的包装工具及临时存放设施；有符合国家标准的危险废物处置设施设备；经营场所依法登记注册且符合规划要求；申请材料：无；办理流程：无；法律依据：《中华人民共和国固体废物污染环境防治法》；《危险废物经营许可证管理办法》（国务院令第408号）；《湖北省固体废物污染环境防治条例》；受理机构：湖北省生态环境厅相关处室",
+    "item_type": "行政许可",
+    "impl_code": "11420000MB18032518200011600700002",
+    "accept_org": "湖北省生态环境厅相关处室",
+    "level": "省级",
+    "subject_type": "法人/其他组织",
+    "right_source": "依申请",
+    "legal_time": "20个工作日",
+    "promise_time": "15个工作日",
+    "is_online": "是",
+    "handle_form": "网上办理/窗口办理",
+    "is_free": "是",
+    "fee_desc": "无",
+    "handle_location": "湖北省政务服务大厅生态环境厅窗口",
+    "handle_time": "周一至周五 9:00-12:00 14:00-17:00",
+    "contact": "027-87167000",
+    "service_target": "企业",
+    "conditions": [
+      "有3名以上环境工程或相关专业中级职称以上技术人员",
+      "有符合危险货物运输管理规定的运输工具",
+      "有符合环境保护标准的包装工具及临时存放设施",
+      "有符合国家标准的危险废物处置设施设备",
+      "经营场所依法登记注册且符合规划要求"
+    ],
+    "process": [
+      {
+        "step": 1,
+        "name": "无",
+        "handler": "无",
+        "time_limit": "无",
+        "review_std": "无",
+        "result": "无"
+      }
+    ],
+    "materials": [
+      {
+        "name": "无",
+        "type": "无",
+        "required": true,
+        "original": "无"
+      }
+    ],
+    "legal_basis": [
+      "《中华人民共和国固体废物污染环境防治法》",
+      "《危险废物经营许可证管理办法》（国务院令第408号）",
+      "《湖北省固体废物污染环境防治条例》"
+    ],
+    "support_logistics": "否",
+    "support_online_pay": "是",
+    "support_appointment": "是",
+    "support_mobile": "是",
+    "approval_result_type": "固废管理决定书",
+    "common_handle_scope": "湖北省范围内",
+    "is_annual_review": "否",
+    "category": "固废管理",
+    "tags": [
+      "固废管理",
+      "危险废物经营许可"
+    ],
+    "difficulty": "复杂",
+    "target_user": "企业",
+    "keywords": [
+      "危险废物经营许可"
+    ],
+    "dept_code": "11420000MB18032518",
+    "dept_name": "湖北省生态环境厅"
+  },
+  {
+    "title": "危险废物经营许可",
+    "content": "事项名称：危险废物经营许可；办理类型：行政许可；适用对象：企业；申请条件：有3名以上环境工程或相关专业中级职称以上技术人员；有符合危险货物运输管理规定的运输工具；有符合环境保护标准的包装工具及临时存放设施；有符合国家标准的危险废物处置设施设备；经营场所依法登记注册且符合规划要求；申请材料：无；办理流程：无；法律依据：《中华人民共和国固体废物污染环境防治法》；《危险废物经营许可证管理办法》（国务院令第408号）；《湖北省固体废物污染环境防治条例》；受理机构：湖北省生态环境厅相关处室",
+    "item_type": "行政许可",
+    "impl_code": "11420000MB18032518200011600700003",
+    "accept_org": "湖北省生态环境厅相关处室",
+    "level": "省级",
+    "subject_type": "法人/其他组织",
+    "right_source": "依申请",
+    "legal_time": "20个工作日",
+    "promise_time": "15个工作日",
+    "is_online": "是",
+    "handle_form": "网上办理/窗口办理",
+    "is_free": "是",
+    "fee_desc": "无",
+    "handle_location": "湖北省政务服务大厅生态环境厅窗口",
+    "handle_time": "周一至周五 9:00-12:00 14:00-17:00",
+    "contact": "027-87167000",
+    "service_target": "企业",
+    "conditions": [
+      "有3名以上环境工程或相关专业中级职称以上技术人员",
+      "有符合危险货物运输管理规定的运输工具",
+      "有符合环境保护标准的包装工具及临时存放设施",
+      "有符合国家标准的危险废物处置设施设备",
+      "经营场所依法登记注册且符合规划要求"
+    ],
+    "process": [
+      {
+        "step": 1,
+        "name": "无",
+        "handler": "无",
+        "time_limit": "无",
+        "review_std": "无",
+        "result": "无"
+      }
+    ],
+    "materials": [
+      {
+        "name": "无",
+        "type": "无",
+        "required": true,
+        "original": "无"
+      }
+    ],
+    "legal_basis": [
+      "《中华人民共和国固体废物污染环境防治法》",
+      "《危险废物经营许可证管理办法》（国务院令第408号）",
+      "《湖北省固体废物污染环境防治条例》"
+    ],
+    "support_logistics": "否",
+    "support_online_pay": "是",
+    "support_appointment": "是",
+    "support_mobile": "是",
+    "approval_result_type": "固废管理决定书",
+    "common_handle_scope": "湖北省范围内",
+    "is_annual_review": "否",
+    "category": "固废管理",
+    "tags": [
+      "固废管理",
+      "危险废物经营许可"
+    ],
+    "difficulty": "复杂",
+    "target_user": "企业",
+    "keywords": [
+      "危险废物经营许可"
+    ],
+    "dept_code": "11420000MB18032518",
+    "dept_name": "湖北省生态环境厅"
+  },
+  {
+    "title": "危险废物经营许可",
+    "content": "事项名称：危险废物经营许可；办理类型：行政许可；适用对象：企业；申请条件：有3名以上环境工程或相关专业中级职称以上技术人员；有符合危险货物运输管理规定的运输工具；有符合环境保护标准的包装工具及临时存放设施；有符合国家标准的危险废物处置设施设备；经营场所依法登记注册且符合规划要求；申请材料：无；办理流程：无；法律依据：《中华人民共和国固体废物污染环境防治法》；《危险废物经营许可证管理办法》（国务院令第408号）；《湖北省固体废物污染环境防治条例》；受理机构：湖北省生态环境厅相关处室",
+    "item_type": "行政许可",
+    "impl_code": "11420000MB18032518200011600700004",
+    "accept_org": "湖北省生态环境厅相关处室",
+    "level": "省级",
+    "subject_type": "法人/其他组织",
+    "right_source": "依申请",
+    "legal_time": "20个工作日",
+    "promise_time": "15个工作日",
+    "is_online": "是",
+    "handle_form": "网上办理/窗口办理",
+    "is_free": "是",
+    "fee_desc": "无",
+    "handle_location": "湖北省政务服务大厅生态环境厅窗口",
+    "handle_time": "周一至周五 9:00-12:00 14:00-17:00",
+    "contact": "027-87167000",
+    "service_target": "企业",
+    "conditions": [
+      "有3名以上环境工程或相关专业中级职称以上技术人员",
+      "有符合危险货物运输管理规定的运输工具",
+      "有符合环境保护标准的包装工具及临时存放设施",
+      "有符合国家标准的危险废物处置设施设备",
+      "经营场所依法登记注册且符合规划要求"
+    ],
+    "process": [
+      {
+        "step": 1,
+        "name": "无",
+        "handler": "无",
+        "time_limit": "无",
+        "review_std": "无",
+        "result": "无"
+      }
+    ],
+    "materials": [
+      {
+        "name": "无",
+        "type": "无",
+        "required": true,
+        "original": "无"
+      }
+    ],
+    "legal_basis": [
+      "《中华人民共和国固体废物污染环境防治法》",
+      "《危险废物经营许可证管理办法》（国务院令第408号）",
+      "《湖北省固体废物污染环境防治条例》"
+    ],
+    "support_logistics": "否",
+    "support_online_pay": "是",
+    "support_appointment": "是",
+    "support_mobile": "是",
+    "approval_result_type": "固废管理决定书",
+    "common_handle_scope": "湖北省范围内",
+    "is_annual_review": "否",
+    "category": "固废管理",
+    "tags": [
+      "固废管理",
+      "危险废物经营许可"
+    ],
+    "difficulty": "复杂",
+    "target_user": "企业",
+    "keywords": [
+      "危险废物经营许可"
+    ],
+    "dept_code": "11420000MB18032518",
+    "dept_name": "湖北省生态环境厅"
+  },
+  {
+    "title": "固体废物跨省贮存、处置审批",
+    "content": "事项名称：固体废物跨省贮存、处置审批；办理类型：行政许可；适用对象：企业/个人；申请条件：固体废物产生单位须依法登记注册；转移去向单位须具备相应固废处置能力和资质；须制定固体废物污染防治方案；申请材料：无；办理流程：无；法律依据：《中华人民共和国固体废物污染环境防治法》；《湖北省固体废物污染环境防治条例》；受理机构：湖北省生态环境厅相关处室",
+    "item_type": "行政许可",
+    "impl_code": "11420000MB18032518200011601100001",
+    "accept_org": "湖北省生态环境厅相关处室",
+    "level": "省级",
+    "subject_type": "法人/其他组织",
+    "right_source": "依申请",
+    "legal_time": "20个工作日",
+    "promise_time": "15个工作日",
+    "is_online": "是",
+    "handle_form": "网上办理/窗口办理",
+    "is_free": "是",
+    "fee_desc": "无",
+    "handle_location": "湖北省政务服务大厅生态环境厅窗口",
+    "handle_time": "周一至周五 9:00-12:00 14:00-17:00",
+    "contact": "027-87167000",
+    "service_target": "企业/个人",
+    "conditions": [
+      "固体废物产生单位须依法登记注册",
+      "转移去向单位须具备相应固废处置能力和资质",
+      "须制定固体废物污染防治方案"
+    ],
+    "process": [
+      {
+        "step": 1,
+        "name": "无",
+        "handler": "无",
+        "time_limit": "无",
+        "review_std": "无",
+        "result": "无"
+      }
+    ],
+    "materials": [
+      {
+        "name": "无",
+        "type": "无",
+        "required": true,
+        "original": "无"
+      }
+    ],
+    "legal_basis": [
+      "《中华人民共和国固体废物污染环境防治法》",
+      "《湖北省固体废物污染环境防治条例》"
+    ],
+    "support_logistics": "否",
+    "support_online_pay": "是",
+    "support_appointment": "是",
+    "support_mobile": "是",
+    "approval_result_type": "固废管理决定书",
+    "common_handle_scope": "湖北省范围内",
+    "is_annual_review": "否",
+    "category": "固废管理",
+    "tags": [
+      "固废管理",
+      "处置审批"
+    ],
+    "difficulty": "复杂",
+    "target_user": "企业/个人",
+    "keywords": [
+      "处置审批"
+    ],
+    "dept_code": "11420000MB18032518",
+    "dept_name": "湖北省生态环境厅"
+  },
+  {
+    "title": "必需经水路运输医疗废物审批",
+    "content": "事项名称：必需经水路运输医疗废物审批；办理类型：行政许可；适用对象：企业/个人；申请条件：须为依法设立的医疗废物处置机构；陆路运输确实无法实现，须经水路运输；水路运输符合国家有关危险货物水路运输的管理规定；申请材料：无；办理流程：无；法律依据：《医疗废物管理条例》（国务院令第380号）；《中华人民共和国固体废物污染环境防治法》；受理机构：湖北省生态环境厅相关处室",
+    "item_type": "行政许可",
+    "impl_code": "11420000MB18032518200011601200001",
+    "accept_org": "湖北省生态环境厅相关处室",
+    "level": "省级",
+    "subject_type": "法人/其他组织",
+    "right_source": "依申请",
+    "legal_time": "20个工作日",
+    "promise_time": "15个工作日",
+    "is_online": "是",
+    "handle_form": "网上办理/窗口办理",
+    "is_free": "是",
+    "fee_desc": "无",
+    "handle_location": "湖北省政务服务大厅生态环境厅窗口",
+    "handle_time": "周一至周五 9:00-12:00 14:00-17:00",
+    "contact": "027-87167000",
+    "service_target": "企业/个人",
+    "conditions": [
+      "须为依法设立的医疗废物处置机构",
+      "陆路运输确实无法实现，须经水路运输",
+      "水路运输符合国家有关危险货物水路运输的管理规定"
+    ],
+    "process": [
+      {
+        "step": 1,
+        "name": "无",
+        "handler": "无",
+        "time_limit": "无",
+        "review_std": "无",
+        "result": "无"
+      }
+    ],
+    "materials": [
+      {
+        "name": "无",
+        "type": "无",
+        "required": true,
+        "original": "无"
+      }
+    ],
+    "legal_basis": [
+      "《医疗废物管理条例》（国务院令第380号）",
+      "《中华人民共和国固体废物污染环境防治法》"
+    ],
+    "support_logistics": "否",
+    "support_online_pay": "是",
+    "support_appointment": "是",
+    "support_mobile": "是",
+    "approval_result_type": "固废管理决定书",
+    "common_handle_scope": "湖北省范围内",
+    "is_annual_review": "否",
+    "category": "固废管理",
+    "tags": [
+      "固废管理",
+      "运输医疗废物审批"
+    ],
+    "difficulty": "复杂",
+    "target_user": "企业/个人",
+    "keywords": [
+      "运输医疗废物审批"
+    ],
+    "dept_code": "11420000MB18032518",
+    "dept_name": "湖北省生态环境厅"
+  },
+  {
+    "title": "辐射安全许可",
+    "content": "事项名称：辐射安全许可；办理类型：行政许可；适用对象：企业/个人；申请条件：有与辐射工作相适应的场所、设施和设备；有专职或兼职的辐射安全与防护专业技术人员；有健全的安全操作规程和规章制度；配备必要的防护用品和监测仪器；有完善的辐射事故应急处理措施；申请材料：无；办理流程：无；法律依据：《中华人民共和国放射性污染防治法》；《放射性同位素与射线装置安全和防护条例》（国务院令第449号）；《放射性同位素与射线装置安全许可管理办法》（原环保部令第31号）；受理机构：湖北省生态环境厅相关处室",
+    "item_type": "行政许可",
+    "impl_code": "11420000MB18032518200011601500003",
+    "accept_org": "湖北省生态环境厅相关处室",
+    "level": "省级",
+    "subject_type": "法人/其他组织",
+    "right_source": "依申请",
+    "legal_time": "20个工作日",
+    "promise_time": "15个工作日",
+    "is_online": "是",
+    "handle_form": "网上办理/窗口办理",
+    "is_free": "是",
+    "fee_desc": "无",
+    "handle_location": "湖北省政务服务大厅生态环境厅窗口",
+    "handle_time": "周一至周五 9:00-12:00 14:00-17:00",
+    "contact": "027-87167000",
+    "service_target": "企业/个人",
+    "conditions": [
+      "有与辐射工作相适应的场所、设施和设备",
+      "有专职或兼职的辐射安全与防护专业技术人员",
+      "有健全的安全操作规程和规章制度",
+      "配备必要的防护用品和监测仪器",
+      "有完善的辐射事故应急处理措施"
+    ],
+    "process": [
+      {
+        "step": 1,
+        "name": "无",
+        "handler": "无",
+        "time_limit": "无",
+        "review_std": "无",
+        "result": "无"
+      }
+    ],
+    "materials": [
+      {
+        "name": "无",
+        "type": "无",
+        "required": true,
+        "original": "无"
+      }
+    ],
+    "legal_basis": [
+      "《中华人民共和国放射性污染防治法》",
+      "《放射性同位素与射线装置安全和防护条例》（国务院令第449号）",
+      "《放射性同位素与射线装置安全许可管理办法》（原环保部令第31号）"
+    ],
+    "support_logistics": "否",
+    "support_online_pay": "是",
+    "support_appointment": "是",
+    "support_mobile": "是",
+    "approval_result_type": "辐射安全决定书",
+    "common_handle_scope": "湖北省范围内",
+    "is_annual_review": "否",
+    "category": "辐射安全",
+    "tags": [
+      "辐射安全",
+      "辐射安全许可"
+    ],
+    "difficulty": "复杂",
+    "target_user": "企业/个人",
+    "keywords": [
+      "辐射安全许可"
+    ],
+    "dept_code": "11420000MB18032518",
+    "dept_name": "湖北省生态环境厅"
+  },
+  {
+    "title": "在野外进行放射性同位素示踪试验审批",
+    "content": "事项名称：在野外进行放射性同位素示踪试验审批；办理类型：行政许可；适用对象：企业/个人；申请条件：无；申请材料：无；办理流程：无；法律依据：无；受理机构：湖北省生态环境厅相关处室",
+    "item_type": "行政许可",
+    "impl_code": "11420000MB18032518200011601600001",
+    "accept_org": "湖北省生态环境厅相关处室",
+    "level": "省级",
+    "subject_type": "法人/其他组织",
+    "right_source": "依申请",
+    "legal_time": "20个工作日",
+    "promise_time": "15个工作日",
+    "is_online": "是",
+    "handle_form": "网上办理/窗口办理",
+    "is_free": "是",
+    "fee_desc": "无",
+    "handle_location": "湖北省政务服务大厅生态环境厅窗口",
+    "handle_time": "周一至周五 9:00-12:00 14:00-17:00",
+    "contact": "027-87167000",
+    "service_target": "企业/个人",
+    "conditions": [
+      "无"
+    ],
+    "process": [
+      {
+        "step": 1,
+        "name": "无",
+        "handler": "无",
+        "time_limit": "无",
+        "review_std": "无",
+        "result": "无"
+      }
+    ],
+    "materials": [
+      {
+        "name": "无",
+        "type": "无",
+        "required": true,
+        "original": "无"
+      }
+    ],
+    "legal_basis": [
+      "无"
+    ],
+    "support_logistics": "否",
+    "support_online_pay": "是",
+    "support_appointment": "是",
+    "support_mobile": "是",
+    "approval_result_type": "辐射安全决定书",
+    "common_handle_scope": "湖北省范围内",
+    "is_annual_review": "否",
+    "category": "辐射安全",
+    "tags": [
+      "辐射安全",
+      "位素示踪试验审批"
+    ],
+    "difficulty": "复杂",
+    "target_user": "企业/个人",
+    "keywords": [
+      "位素示踪试验审批"
+    ],
+    "dept_code": "11420000MB18032518",
+    "dept_name": "湖北省生态环境厅"
+  },
+  {
+    "title": "京都议定书清洁发展机制合作项目审批事项（试运行）",
+    "content": "事项名称：京都议定书清洁发展机制合作项目审批事项（试运行）；办理类型：行政许可；适用对象：企业/个人；申请条件：无；申请材料：无；办理流程：无；法律依据：无；受理机构：湖北省生态环境厅相关处室",
+    "item_type": "行政许可",
+    "impl_code": "11420000MB18032518200011604700001",
+    "accept_org": "湖北省生态环境厅相关处室",
+    "level": "省级",
+    "subject_type": "法人/其他组织",
+    "right_source": "依申请",
+    "legal_time": "20个工作日",
+    "promise_time": "15个工作日",
+    "is_online": "是",
+    "handle_form": "网上办理/窗口办理",
+    "is_free": "是",
+    "fee_desc": "无",
+    "handle_location": "湖北省政务服务大厅生态环境厅窗口",
+    "handle_time": "周一至周五 9:00-12:00 14:00-17:00",
+    "contact": "027-87167000",
+    "service_target": "企业/个人",
+    "conditions": [
+      "无"
+    ],
+    "process": [
+      {
+        "step": 1,
+        "name": "无",
+        "handler": "无",
+        "time_limit": "无",
+        "review_std": "无",
+        "result": "无"
+      }
+    ],
+    "materials": [
+      {
+        "name": "无",
+        "type": "无",
+        "required": true,
+        "original": "无"
+      }
+    ],
+    "legal_basis": [
+      "无"
+    ],
+    "support_logistics": "否",
+    "support_online_pay": "是",
+    "support_appointment": "是",
+    "support_mobile": "是",
+    "approval_result_type": "碳排放交易决定书",
+    "common_handle_scope": "湖北省范围内",
+    "is_annual_review": "否",
+    "category": "碳排放交易",
+    "tags": [
+      "碳排放交易",
+      "机制合作项目审批"
+    ],
+    "difficulty": "复杂",
+    "target_user": "企业/个人",
+    "keywords": [
+      "机制合作项目审批"
+    ],
+    "dept_code": "11420000MB18032518",
+    "dept_name": "湖北省生态环境厅"
+  },
+  {
+    "title": "一般建设项目环境影响评价审批",
+    "content": "事项名称：一般建设项目环境影响评价审批；办理类型：行政许可；适用对象：企业/个人；申请条件：建设项目须符合国家和地方产业政策及规划要求；须委托具备相应技术能力的机构编制环评文件；须在项目开工建设前取得环评审批意见；重点项目编制环境影响报告书，一般项目编制报告表；申请材料：无；办理流程：无；法律依据：《中华人民共和国环境影响评价法》；《建设项目环境保护管理条例》（国务院令第682号）；《湖北省建设项目环境影响评价审批程序规定》；受理机构：湖北省生态环境厅相关处室",
+    "item_type": "行政许可",
+    "impl_code": "11420000MB18032518200011605500001",
+    "accept_org": "湖北省生态环境厅相关处室",
+    "level": "省级",
+    "subject_type": "法人/其他组织",
+    "right_source": "依申请",
+    "legal_time": "20个工作日",
+    "promise_time": "15个工作日",
+    "is_online": "是",
+    "handle_form": "网上办理/窗口办理",
+    "is_free": "是",
+    "fee_desc": "无",
+    "handle_location": "湖北省政务服务大厅生态环境厅窗口",
+    "handle_time": "周一至周五 9:00-12:00 14:00-17:00",
+    "contact": "027-87167000",
+    "service_target": "企业/个人",
+    "conditions": [
+      "建设项目须符合国家和地方产业政策及规划要求",
+      "须委托具备相应技术能力的机构编制环评文件",
+      "须在项目开工建设前取得环评审批意见",
+      "重点项目编制环境影响报告书，一般项目编制报告表"
+    ],
+    "process": [
+      {
+        "step": 1,
+        "name": "无",
+        "handler": "无",
+        "time_limit": "无",
+        "review_std": "无",
+        "result": "无"
+      }
+    ],
+    "materials": [
+      {
+        "name": "无",
+        "type": "无",
+        "required": true,
+        "original": "无"
+      }
+    ],
+    "legal_basis": [
+      "《中华人民共和国环境影响评价法》",
+      "《建设项目环境保护管理条例》（国务院令第682号）",
+      "《湖北省建设项目环境影响评价审批程序规定》"
+    ],
+    "support_logistics": "否",
+    "support_online_pay": "是",
+    "support_appointment": "是",
+    "support_mobile": "是",
+    "approval_result_type": "环评审批决定书",
+    "common_handle_scope": "湖北省范围内",
+    "is_annual_review": "否",
+    "category": "环评审批",
+    "tags": [
+      "环评审批",
+      "项目环境影响评价"
+    ],
+    "difficulty": "复杂",
+    "target_user": "企业/个人",
+    "keywords": [
+      "项目环境影响评价"
+    ],
+    "dept_code": "11420000MB18032518",
+    "dept_name": "湖北省生态环境厅"
+  },
+  {
+    "title": "一般建设项目环境影响评价审批",
+    "content": "事项名称：一般建设项目环境影响评价审批；办理类型：行政许可；适用对象：企业/个人；申请条件：建设项目须符合国家和地方产业政策及规划要求；须委托具备相应技术能力的机构编制环评文件；须在项目开工建设前取得环评审批意见；重点项目编制环境影响报告书，一般项目编制报告表；申请材料：无；办理流程：无；法律依据：《中华人民共和国环境影响评价法》；《建设项目环境保护管理条例》（国务院令第682号）；《湖北省建设项目环境影响评价审批程序规定》；受理机构：湖北省生态环境厅相关处室",
+    "item_type": "行政许可",
+    "impl_code": "11420000MB18032518200011605500003",
+    "accept_org": "湖北省生态环境厅相关处室",
+    "level": "省级",
+    "subject_type": "法人/其他组织",
+    "right_source": "依申请",
+    "legal_time": "20个工作日",
+    "promise_time": "15个工作日",
+    "is_online": "是",
+    "handle_form": "网上办理/窗口办理",
+    "is_free": "是",
+    "fee_desc": "无",
+    "handle_location": "湖北省政务服务大厅生态环境厅窗口",
+    "handle_time": "周一至周五 9:00-12:00 14:00-17:00",
+    "contact": "027-87167000",
+    "service_target": "企业/个人",
+    "conditions": [
+      "建设项目须符合国家和地方产业政策及规划要求",
+      "须委托具备相应技术能力的机构编制环评文件",
+      "须在项目开工建设前取得环评审批意见",
+      "重点项目编制环境影响报告书，一般项目编制报告表"
+    ],
+    "process": [
+      {
+        "step": 1,
+        "name": "无",
+        "handler": "无",
+        "time_limit": "无",
+        "review_std": "无",
+        "result": "无"
+      }
+    ],
+    "materials": [
+      {
+        "name": "无",
+        "type": "无",
+        "required": true,
+        "original": "无"
+      }
+    ],
+    "legal_basis": [
+      "《中华人民共和国环境影响评价法》",
+      "《建设项目环境保护管理条例》（国务院令第682号）",
+      "《湖北省建设项目环境影响评价审批程序规定》"
+    ],
+    "support_logistics": "否",
+    "support_online_pay": "是",
+    "support_appointment": "是",
+    "support_mobile": "是",
+    "approval_result_type": "环评审批决定书",
+    "common_handle_scope": "湖北省范围内",
+    "is_annual_review": "否",
+    "category": "环评审批",
+    "tags": [
+      "环评审批",
+      "项目环境影响评价"
+    ],
+    "difficulty": "复杂",
+    "target_user": "企业/个人",
+    "keywords": [
+      "项目环境影响评价"
+    ],
+    "dept_code": "11420000MB18032518",
+    "dept_name": "湖北省生态环境厅"
+  },
+  {
+    "title": "贮存危险废物超过一年的批准",
+    "content": "事项名称：贮存危险废物超过一年的批准；办理类型：行政许可；适用对象：企业/个人；申请条件：危险废物产生单位因不可抗力或特殊原因确需超过一年贮存；须说明超期贮存的原因及预计处置时间；贮存设施须符合危险废物贮存污染控制标准；申请材料：无；办理流程：无；法律依据：《中华人民共和国固体废物污染环境防治法》第八十一条；《危险废物贮存污染控制标准》（GB 18597）；受理机构：湖北省生态环境厅相关处室",
+    "item_type": "行政许可",
+    "impl_code": "11420000MB18032518200011605700001",
+    "accept_org": "湖北省生态环境厅相关处室",
+    "level": "省级",
+    "subject_type": "法人/其他组织",
+    "right_source": "依申请",
+    "legal_time": "20个工作日",
+    "promise_time": "15个工作日",
+    "is_online": "是",
+    "handle_form": "网上办理/窗口办理",
+    "is_free": "是",
+    "fee_desc": "无",
+    "handle_location": "湖北省政务服务大厅生态环境厅窗口",
+    "handle_time": "周一至周五 9:00-12:00 14:00-17:00",
+    "contact": "027-87167000",
+    "service_target": "企业/个人",
+    "conditions": [
+      "危险废物产生单位因不可抗力或特殊原因确需超过一年贮存",
+      "须说明超期贮存的原因及预计处置时间",
+      "贮存设施须符合危险废物贮存污染控制标准"
+    ],
+    "process": [
+      {
+        "step": 1,
+        "name": "无",
+        "handler": "无",
+        "time_limit": "无",
+        "review_std": "无",
+        "result": "无"
+      }
+    ],
+    "materials": [
+      {
+        "name": "无",
+        "type": "无",
+        "required": true,
+        "original": "无"
+      }
+    ],
+    "legal_basis": [
+      "《中华人民共和国固体废物污染环境防治法》第八十一条",
+      "《危险废物贮存污染控制标准》（GB 18597）"
+    ],
+    "support_logistics": "否",
+    "support_online_pay": "是",
+    "support_appointment": "是",
+    "support_mobile": "是",
+    "approval_result_type": "固废管理决定书",
+    "common_handle_scope": "湖北省范围内",
+    "is_annual_review": "否",
+    "category": "固废管理",
+    "tags": [
+      "固废管理"
+    ],
+    "difficulty": "中等",
+    "target_user": "企业/个人",
+    "keywords": [
+      "危险废物",
+      "超期贮存",
+      "贮存批准",
+      "固废",
+      "一年以上"
+    ],
+    "dept_code": "11420000MB18032518",
+    "dept_name": "湖北省生态环境厅"
+  },
+  {
+    "title": "确定安装污染物排放自动监控设备重点排污单位名录",
+    "content": "事项名称：确定安装污染物排放自动监控设备重点排污单位名录；办理类型：行政许可；适用对象：企业；申请条件：无；申请材料：无；办理流程：无；法律依据：无；受理机构：湖北省生态环境厅相关处室",
+    "item_type": "行政许可",
+    "impl_code": "11420000MB18032518200071600500001",
+    "accept_org": "湖北省生态环境厅相关处室",
+    "level": "省级",
+    "subject_type": "法人/其他组织",
+    "right_source": "依申请",
+    "legal_time": "20个工作日",
+    "promise_time": "15个工作日",
+    "is_online": "是",
+    "handle_form": "网上办理/窗口办理",
+    "is_free": "是",
+    "fee_desc": "无",
+    "handle_location": "湖北省政务服务大厅生态环境厅窗口",
+    "handle_time": "周一至周五 9:00-12:00 14:00-17:00",
+    "contact": "027-87167000",
+    "service_target": "企业",
+    "conditions": [
+      "无"
+    ],
+    "process": [
+      {
+        "step": 1,
+        "name": "无",
+        "handler": "无",
+        "time_limit": "无",
+        "review_std": "无",
+        "result": "无"
+      }
+    ],
+    "materials": [
+      {
+        "name": "无",
+        "type": "无",
+        "required": true,
+        "original": "无"
+      }
+    ],
+    "legal_basis": [
+      "无"
+    ],
+    "support_logistics": "否",
+    "support_online_pay": "是",
+    "support_appointment": "是",
+    "support_mobile": "是",
+    "approval_result_type": "排污许可决定书",
+    "common_handle_scope": "湖北省范围内",
+    "is_annual_review": "否",
+    "category": "排污许可",
+    "tags": [
+      "排污许可"
+    ],
+    "difficulty": "中等",
+    "target_user": "企业",
+    "keywords": [],
+    "dept_code": "11420000MB18032518",
+    "dept_name": "湖北省生态环境厅"
+  },
+  {
+    "title": "江河、湖泊新建、改建或者扩大排污口审批",
+    "content": "事项名称：江河、湖泊新建、改建或者扩大排污口审批；办理类型：行政许可；适用对象：企业/个人；申请条件：无；申请材料：无；办理流程：无；法律依据：无；受理机构：湖北省生态环境厅相关处室",
+    "item_type": "行政许可",
+    "impl_code": "11420000MB180325182420116018W0001",
+    "accept_org": "湖北省生态环境厅相关处室",
+    "level": "省级",
+    "subject_type": "法人/其他组织",
+    "right_source": "依申请",
+    "legal_time": "20个工作日",
+    "promise_time": "15个工作日",
+    "is_online": "是",
+    "handle_form": "网上办理/窗口办理",
+    "is_free": "是",
+    "fee_desc": "无",
+    "handle_location": "湖北省政务服务大厅生态环境厅窗口",
+    "handle_time": "周一至周五 9:00-12:00 14:00-17:00",
+    "contact": "027-87167000",
+    "service_target": "企业/个人",
+    "conditions": [
+      "无"
+    ],
+    "process": [
+      {
+        "step": 1,
+        "name": "无",
+        "handler": "无",
+        "time_limit": "无",
+        "review_std": "无",
+        "result": "无"
+      }
+    ],
+    "materials": [
+      {
+        "name": "无",
+        "type": "无",
+        "required": true,
+        "original": "无"
+      }
+    ],
+    "legal_basis": [
+      "无"
+    ],
+    "support_logistics": "否",
+    "support_online_pay": "是",
+    "support_appointment": "是",
+    "support_mobile": "是",
+    "approval_result_type": "排污许可决定书",
+    "common_handle_scope": "湖北省范围内",
+    "is_annual_review": "否",
+    "category": "排污许可",
+    "tags": [
+      "排污许可",
+      "者扩大排污口审批"
+    ],
+    "difficulty": "复杂",
+    "target_user": "企业/个人",
+    "keywords": [
+      "者扩大排污口审批"
+    ],
+    "dept_code": "11420000MB18032518",
+    "dept_name": "湖北省生态环境厅"
+  },
+  {
+    "title": "放射性同位素转让完成后备案",
+    "content": "事项名称：放射性同位素转让完成后备案；办理类型：行政许可；适用对象：企业/个人；申请条件：无；申请材料：无；办理流程：无；法律依据：无；受理机构：湖北省生态环境厅相关处室",
+    "item_type": "行政许可",
+    "impl_code": "11420000MB180325182421016002W0001",
+    "accept_org": "湖北省生态环境厅相关处室",
+    "level": "省级",
+    "subject_type": "法人/其他组织",
+    "right_source": "依申请",
+    "legal_time": "20个工作日",
+    "promise_time": "15个工作日",
+    "is_online": "是",
+    "handle_form": "网上办理/窗口办理",
+    "is_free": "是",
+    "fee_desc": "无",
+    "handle_location": "湖北省政务服务大厅生态环境厅窗口",
+    "handle_time": "周一至周五 9:00-12:00 14:00-17:00",
+    "contact": "027-87167000",
+    "service_target": "企业/个人",
+    "conditions": [
+      "无"
+    ],
+    "process": [
+      {
+        "step": 1,
+        "name": "无",
+        "handler": "无",
+        "time_limit": "无",
+        "review_std": "无",
+        "result": "无"
+      }
+    ],
+    "materials": [
+      {
+        "name": "无",
+        "type": "无",
+        "required": true,
+        "original": "无"
+      }
+    ],
+    "legal_basis": [
+      "无"
+    ],
+    "support_logistics": "否",
+    "support_online_pay": "是",
+    "support_appointment": "是",
+    "support_mobile": "是",
+    "approval_result_type": "辐射安全决定书",
+    "common_handle_scope": "湖北省范围内",
+    "is_annual_review": "否",
+    "category": "辐射安全",
+    "tags": [
+      "辐射安全",
+      "素转让完成后备案"
+    ],
+    "difficulty": "简单",
+    "target_user": "企业/个人",
+    "keywords": [
+      "素转让完成后备案"
+    ],
+    "dept_code": "11420000MB18032518",
+    "dept_name": "湖北省生态环境厅"
+  },
+  {
+    "title": "一类放射性物品运输前备案",
+    "content": "事项名称：一类放射性物品运输前备案；办理类型：行政许可；适用对象：企业/个人；申请条件：无；申请材料：无；办理流程：无；法律依据：无；受理机构：湖北省生态环境厅相关处室",
+    "item_type": "行政许可",
+    "impl_code": "11420000MB180325182421016004W0001",
+    "accept_org": "湖北省生态环境厅相关处室",
+    "level": "省级",
+    "subject_type": "法人/其他组织",
+    "right_source": "依申请",
+    "legal_time": "20个工作日",
+    "promise_time": "15个工作日",
+    "is_online": "是",
+    "handle_form": "网上办理/窗口办理",
+    "is_free": "是",
+    "fee_desc": "无",
+    "handle_location": "湖北省政务服务大厅生态环境厅窗口",
+    "handle_time": "周一至周五 9:00-12:00 14:00-17:00",
+    "contact": "027-87167000",
+    "service_target": "企业/个人",
+    "conditions": [
+      "无"
+    ],
+    "process": [
+      {
+        "step": 1,
+        "name": "无",
+        "handler": "无",
+        "time_limit": "无",
+        "review_std": "无",
+        "result": "无"
+      }
+    ],
+    "materials": [
+      {
+        "name": "无",
+        "type": "无",
+        "required": true,
+        "original": "无"
+      }
+    ],
+    "legal_basis": [
+      "无"
+    ],
+    "support_logistics": "否",
+    "support_online_pay": "是",
+    "support_appointment": "是",
+    "support_mobile": "是",
+    "approval_result_type": "辐射安全决定书",
+    "common_handle_scope": "湖北省范围内",
+    "is_annual_review": "否",
+    "category": "辐射安全",
+    "tags": [
+      "辐射安全",
+      "性物品运输前备案"
+    ],
+    "difficulty": "简单",
+    "target_user": "企业/个人",
+    "keywords": [
+      "性物品运输前备案"
+    ],
+    "dept_code": "11420000MB18032518",
+    "dept_name": "湖北省生态环境厅"
+  },
+  {
+    "title": "对规划环境影响报告书的审查",
+    "content": "事项名称：对规划环境影响报告书的审查；办理类型：行政许可；适用对象：企业/个人；申请条件：无；申请材料：无；办理流程：无；法律依据：无；受理机构：湖北省生态环境厅相关处室",
+    "item_type": "行政许可",
+    "impl_code": "11420000MB180325182421016006W0001",
+    "accept_org": "湖北省生态环境厅相关处室",
+    "level": "省级",
+    "subject_type": "法人/其他组织",
+    "right_source": "依申请",
+    "legal_time": "20个工作日",
+    "promise_time": "15个工作日",
+    "is_online": "是",
+    "handle_form": "网上办理/窗口办理",
+    "is_free": "是",
+    "fee_desc": "无",
+    "handle_location": "湖北省政务服务大厅生态环境厅窗口",
+    "handle_time": "周一至周五 9:00-12:00 14:00-17:00",
+    "contact": "027-87167000",
+    "service_target": "企业/个人",
+    "conditions": [
+      "无"
+    ],
+    "process": [
+      {
+        "step": 1,
+        "name": "无",
+        "handler": "无",
+        "time_limit": "无",
+        "review_std": "无",
+        "result": "无"
+      }
+    ],
+    "materials": [
+      {
+        "name": "无",
+        "type": "无",
+        "required": true,
+        "original": "无"
+      }
+    ],
+    "legal_basis": [
+      "无"
+    ],
+    "support_logistics": "否",
+    "support_online_pay": "是",
+    "support_appointment": "是",
+    "support_mobile": "是",
+    "approval_result_type": "其他政务事项决定书",
+    "common_handle_scope": "湖北省范围内",
+    "is_annual_review": "否",
+    "category": "其他政务事项",
+    "tags": [
+      "其他政务事项"
+    ],
+    "difficulty": "中等",
+    "target_user": "企业/个人",
+    "keywords": [],
+    "dept_code": "11420000MB18032518",
+    "dept_name": "湖北省生态环境厅"
+  },
+  {
+    "title": "发布辐射环境质量监测信息",
+    "content": "事项名称：发布辐射环境质量监测信息；办理类型：行政许可；适用对象：企业/个人；申请条件：无；申请材料：无；办理流程：无；法律依据：无；受理机构：湖北省生态环境厅相关处室",
+    "item_type": "行政许可",
+    "impl_code": "11420000MB180325182422016002W0001",
+    "accept_org": "湖北省生态环境厅相关处室",
+    "level": "省级",
+    "subject_type": "法人/其他组织",
+    "right_source": "依申请",
+    "legal_time": "20个工作日",
+    "promise_time": "15个工作日",
+    "is_online": "是",
+    "handle_form": "网上办理/窗口办理",
+    "is_free": "是",
+    "fee_desc": "无",
+    "handle_location": "湖北省政务服务大厅生态环境厅窗口",
+    "handle_time": "周一至周五 9:00-12:00 14:00-17:00",
+    "contact": "027-87167000",
+    "service_target": "企业/个人",
+    "conditions": [
+      "无"
+    ],
+    "process": [
+      {
+        "step": 1,
+        "name": "无",
+        "handler": "无",
+        "time_limit": "无",
+        "review_std": "无",
+        "result": "无"
+      }
+    ],
+    "materials": [
+      {
+        "name": "无",
+        "type": "无",
+        "required": true,
+        "original": "无"
+      }
+    ],
+    "legal_basis": [
+      "无"
+    ],
+    "support_logistics": "否",
+    "support_online_pay": "是",
+    "support_appointment": "是",
+    "support_mobile": "是",
+    "approval_result_type": "辐射安全决定书",
+    "common_handle_scope": "湖北省范围内",
+    "is_annual_review": "否",
+    "category": "辐射安全",
+    "tags": [
+      "辐射安全"
+    ],
+    "difficulty": "中等",
+    "target_user": "企业/个人",
+    "keywords": [],
+    "dept_code": "11420000MB18032518",
+    "dept_name": "湖北省生态环境厅"
+  },
+  {
+    "title": "发布重点排污单位污染源监督性监测信息",
+    "content": "事项名称：发布重点排污单位污染源监督性监测信息；办理类型：行政许可；适用对象：企业；申请条件：无；申请材料：无；办理流程：无；法律依据：无；受理机构：湖北省生态环境厅相关处室",
+    "item_type": "行政许可",
+    "impl_code": "11420000MB180325182422016003W0001",
+    "accept_org": "湖北省生态环境厅相关处室",
+    "level": "省级",
+    "subject_type": "法人/其他组织",
+    "right_source": "依申请",
+    "legal_time": "20个工作日",
+    "promise_time": "15个工作日",
+    "is_online": "是",
+    "handle_form": "网上办理/窗口办理",
+    "is_free": "是",
+    "fee_desc": "无",
+    "handle_location": "湖北省政务服务大厅生态环境厅窗口",
+    "handle_time": "周一至周五 9:00-12:00 14:00-17:00",
+    "contact": "027-87167000",
+    "service_target": "企业",
+    "conditions": [
+      "无"
+    ],
+    "process": [
+      {
+        "step": 1,
+        "name": "无",
+        "handler": "无",
+        "time_limit": "无",
+        "review_std": "无",
+        "result": "无"
+      }
+    ],
+    "materials": [
+      {
+        "name": "无",
+        "type": "无",
+        "required": true,
+        "original": "无"
+      }
+    ],
+    "legal_basis": [
+      "无"
+    ],
+    "support_logistics": "否",
+    "support_online_pay": "是",
+    "support_appointment": "是",
+    "support_mobile": "是",
+    "approval_result_type": "排污许可决定书",
+    "common_handle_scope": "湖北省范围内",
+    "is_annual_review": "否",
+    "category": "排污许可",
+    "tags": [
+      "排污许可"
+    ],
+    "difficulty": "中等",
+    "target_user": "企业",
+    "keywords": [],
+    "dept_code": "11420000MB18032518",
+    "dept_name": "湖北省生态环境厅"
+  },
+  {
+    "title": "发布年度环境质量状况公报",
+    "content": "事项名称：发布年度环境质量状况公报；办理类型：行政许可；适用对象：企业/个人；申请条件：无；申请材料：无；办理流程：无；法律依据：无；受理机构：湖北省生态环境厅相关处室",
+    "item_type": "行政许可",
+    "impl_code": "11420000MB180325182422016007W0001",
+    "accept_org": "湖北省生态环境厅相关处室",
+    "level": "省级",
+    "subject_type": "法人/其他组织",
+    "right_source": "依申请",
+    "legal_time": "20个工作日",
+    "promise_time": "15个工作日",
+    "is_online": "是",
+    "handle_form": "网上办理/窗口办理",
+    "is_free": "是",
+    "fee_desc": "无",
+    "handle_location": "湖北省政务服务大厅生态环境厅窗口",
+    "handle_time": "周一至周五 9:00-12:00 14:00-17:00",
+    "contact": "027-87167000",
+    "service_target": "企业/个人",
+    "conditions": [
+      "无"
+    ],
+    "process": [
+      {
+        "step": 1,
+        "name": "无",
+        "handler": "无",
+        "time_limit": "无",
+        "review_std": "无",
+        "result": "无"
+      }
+    ],
+    "materials": [
+      {
+        "name": "无",
+        "type": "无",
+        "required": true,
+        "original": "无"
+      }
+    ],
+    "legal_basis": [
+      "无"
+    ],
+    "support_logistics": "否",
+    "support_online_pay": "是",
+    "support_appointment": "是",
+    "support_mobile": "是",
+    "approval_result_type": "其他政务事项决定书",
+    "common_handle_scope": "湖北省范围内",
+    "is_annual_review": "否",
+    "category": "其他政务事项",
+    "tags": [
+      "其他政务事项"
+    ],
+    "difficulty": "中等",
+    "target_user": "企业/个人",
+    "keywords": [],
+    "dept_code": "11420000MB18032518",
+    "dept_name": "湖北省生态环境厅"
+  },
+  {
+    "title": "环境损害赔偿纠纷监测",
+    "content": "事项名称：环境损害赔偿纠纷监测；办理类型：行政许可；适用对象：企业/个人；申请条件：无；申请材料：无；办理流程：无；法律依据：无；受理机构：湖北省生态环境厅相关处室",
+    "item_type": "行政许可",
+    "impl_code": "11420000MB180325182422016009W0001",
+    "accept_org": "湖北省生态环境厅相关处室",
+    "level": "省级",
+    "subject_type": "法人/其他组织",
+    "right_source": "依申请",
+    "legal_time": "20个工作日",
+    "promise_time": "15个工作日",
+    "is_online": "是",
+    "handle_form": "网上办理/窗口办理",
+    "is_free": "是",
+    "fee_desc": "无",
+    "handle_location": "湖北省政务服务大厅生态环境厅窗口",
+    "handle_time": "周一至周五 9:00-12:00 14:00-17:00",
+    "contact": "027-87167000",
+    "service_target": "企业/个人",
+    "conditions": [
+      "无"
+    ],
+    "process": [
+      {
+        "step": 1,
+        "name": "无",
+        "handler": "无",
+        "time_limit": "无",
+        "review_std": "无",
+        "result": "无"
+      }
+    ],
+    "materials": [
+      {
+        "name": "无",
+        "type": "无",
+        "required": true,
+        "original": "无"
+      }
+    ],
+    "legal_basis": [
+      "无"
+    ],
+    "support_logistics": "否",
+    "support_online_pay": "是",
+    "support_appointment": "是",
+    "support_mobile": "是",
+    "approval_result_type": "其他政务事项决定书",
+    "common_handle_scope": "湖北省范围内",
+    "is_annual_review": "否",
+    "category": "其他政务事项",
+    "tags": [
+      "其他政务事项"
+    ],
+    "difficulty": "中等",
+    "target_user": "企业/个人",
+    "keywords": [],
+    "dept_code": "11420000MB18032518",
+    "dept_name": "湖北省生态环境厅"
+  },
+  {
+    "title": "按日或月、季度等定期发布全省空气、水等环境质量及环境监测信息",
+    "content": "事项名称：按日或月、季度等定期发布全省空气、水等环境质量及环境监测信息；办理类型：行政许可；适用对象：企业/个人；申请条件：无；申请材料：无；办理流程：无；法律依据：无；受理机构：湖北省生态环境厅相关处室",
+    "item_type": "行政许可",
+    "impl_code": "11420000MB180325182422016014W0001",
+    "accept_org": "湖北省生态环境厅相关处室",
+    "level": "省级",
+    "subject_type": "法人/其他组织",
+    "right_source": "依申请",
+    "legal_time": "20个工作日",
+    "promise_time": "15个工作日",
+    "is_online": "是",
+    "handle_form": "网上办理/窗口办理",
+    "is_free": "是",
+    "fee_desc": "无",
+    "handle_location": "湖北省政务服务大厅生态环境厅窗口",
+    "handle_time": "周一至周五 9:00-12:00 14:00-17:00",
+    "contact": "027-87167000",
+    "service_target": "企业/个人",
+    "conditions": [
+      "无"
+    ],
+    "process": [
+      {
+        "step": 1,
+        "name": "无",
+        "handler": "无",
+        "time_limit": "无",
+        "review_std": "无",
+        "result": "无"
+      }
+    ],
+    "materials": [
+      {
+        "name": "无",
+        "type": "无",
+        "required": true,
+        "original": "无"
+      }
+    ],
+    "legal_basis": [
+      "无"
+    ],
+    "support_logistics": "否",
+    "support_online_pay": "是",
+    "support_appointment": "是",
+    "support_mobile": "是",
+    "approval_result_type": "其他政务事项决定书",
+    "common_handle_scope": "湖北省范围内",
+    "is_annual_review": "否",
+    "category": "其他政务事项",
+    "tags": [
+      "其他政务事项"
+    ],
+    "difficulty": "中等",
+    "target_user": "企业/个人",
+    "keywords": [],
+    "dept_code": "11420000MB18032518",
+    "dept_name": "湖北省生态环境厅"
+  },
+  {
+    "title": "放射性废源（物）收贮（负责全省范围内废旧放射源、放射性废物的暂时贮存）",
+    "content": "事项名称：放射性废源（物）收贮（负责全省范围内废旧放射源、放射性废物的暂时贮存）；办理类型：行政许可；适用对象：企业/个人；申请条件：无；申请材料：无；办理流程：无；法律依据：无；受理机构：湖北省生态环境厅相关处室",
+    "item_type": "行政许可",
+    "impl_code": "11420000MB180325182422016020W0001",
+    "accept_org": "湖北省生态环境厅相关处室",
+    "level": "省级",
+    "subject_type": "法人/其他组织",
+    "right_source": "依申请",
+    "legal_time": "20个工作日",
+    "promise_time": "15个工作日",
+    "is_online": "是",
+    "handle_form": "网上办理/窗口办理",
+    "is_free": "是",
+    "fee_desc": "无",
+    "handle_location": "湖北省政务服务大厅生态环境厅窗口",
+    "handle_time": "周一至周五 9:00-12:00 14:00-17:00",
+    "contact": "027-87167000",
+    "service_target": "企业/个人",
+    "conditions": [
+      "无"
+    ],
+    "process": [
+      {
+        "step": 1,
+        "name": "无",
+        "handler": "无",
+        "time_limit": "无",
+        "review_std": "无",
+        "result": "无"
+      }
+    ],
+    "materials": [
+      {
+        "name": "无",
+        "type": "无",
+        "required": true,
+        "original": "无"
+      }
+    ],
+    "legal_basis": [
+      "无"
+    ],
+    "support_logistics": "否",
+    "support_online_pay": "是",
+    "support_appointment": "是",
+    "support_mobile": "是",
+    "approval_result_type": "辐射安全决定书",
+    "common_handle_scope": "湖北省范围内",
+    "is_annual_review": "否",
+    "category": "辐射安全",
+    "tags": [
+      "辐射安全"
+    ],
+    "difficulty": "中等",
+    "target_user": "企业/个人",
+    "keywords": [],
+    "dept_code": "11420000MB18032518",
+    "dept_name": "湖北省生态环境厅"
+  },
+  {
+    "title": "污染源监督性监测年报",
+    "content": "事项名称：污染源监督性监测年报；办理类型：公共服务；适用对象：企业/个人；申请条件：无；申请材料：无；办理流程：无；法律依据：无；受理机构：湖北省生态环境厅相关处室",
+    "item_type": "公共服务",
+    "impl_code": "11420000MB180325182422016031W0001",
+    "accept_org": "湖北省生态环境厅相关处室",
+    "level": "省级",
+    "subject_type": "法人/其他组织",
+    "right_source": "依申请",
+    "legal_time": "20个工作日",
+    "promise_time": "15个工作日",
+    "is_online": "是",
+    "handle_form": "网上办理/窗口办理",
+    "is_free": "是",
+    "fee_desc": "无",
+    "handle_location": "湖北省政务服务大厅生态环境厅窗口",
+    "handle_time": "周一至周五 9:00-12:00 14:00-17:00",
+    "contact": "027-87167000",
+    "service_target": "企业/个人",
+    "conditions": [
+      "无"
+    ],
+    "process": [
+      {
+        "step": 1,
+        "name": "无",
+        "handler": "无",
+        "time_limit": "无",
+        "review_std": "无",
+        "result": "无"
+      }
+    ],
+    "materials": [
+      {
+        "name": "无",
+        "type": "无",
+        "required": true,
+        "original": "无"
+      }
+    ],
+    "legal_basis": [
+      "无"
+    ],
+    "support_logistics": "否",
+    "support_online_pay": "是",
+    "support_appointment": "是",
+    "support_mobile": "是",
+    "approval_result_type": "污染防治决定书",
+    "common_handle_scope": "湖北省范围内",
+    "is_annual_review": "否",
+    "category": "污染防治",
+    "tags": [
+      "污染防治"
+    ],
+    "difficulty": "中等",
+    "target_user": "企业/个人",
+    "keywords": [],
+    "dept_code": "11420000MB18032518",
+    "dept_name": "湖北省生态环境厅"
+  },
+  {
+    "title": "环境保护知识普及",
+    "content": "事项名称：环境保护知识普及；办理类型：行政许可；适用对象：企业/个人；申请条件：无；申请材料：无；办理流程：无；法律依据：无；受理机构：湖北省生态环境厅相关处室",
+    "item_type": "行政许可",
+    "impl_code": "11420000MB180325182422016032W0001",
+    "accept_org": "湖北省生态环境厅相关处室",
+    "level": "省级",
+    "subject_type": "法人/其他组织",
+    "right_source": "依申请",
+    "legal_time": "20个工作日",
+    "promise_time": "15个工作日",
+    "is_online": "是",
+    "handle_form": "网上办理/窗口办理",
+    "is_free": "是",
+    "fee_desc": "无",
+    "handle_location": "湖北省政务服务大厅生态环境厅窗口",
+    "handle_time": "周一至周五 9:00-12:00 14:00-17:00",
+    "contact": "027-87167000",
+    "service_target": "企业/个人",
+    "conditions": [
+      "无"
+    ],
+    "process": [
+      {
+        "step": 1,
+        "name": "无",
+        "handler": "无",
+        "time_limit": "无",
+        "review_std": "无",
+        "result": "无"
+      }
+    ],
+    "materials": [
+      {
+        "name": "无",
+        "type": "无",
+        "required": true,
+        "original": "无"
+      }
+    ],
+    "legal_basis": [
+      "无"
+    ],
+    "support_logistics": "否",
+    "support_online_pay": "是",
+    "support_appointment": "是",
+    "support_mobile": "是",
+    "approval_result_type": "其他政务事项决定书",
+    "common_handle_scope": "湖北省范围内",
+    "is_annual_review": "否",
+    "category": "其他政务事项",
+    "tags": [
+      "其他政务事项"
+    ],
+    "difficulty": "中等",
+    "target_user": "企业/个人",
+    "keywords": [],
+    "dept_code": "11420000MB18032518",
+    "dept_name": "湖北省生态环境厅"
+  }
+]

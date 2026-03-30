@@ -1,0 +1,598 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta http-equiv="X-UA-Compatible" content="ie=edge">
+<title>æ¹åæ¿å¡æå¡ç½</title>
+<link rel="stylesheet" href="../../common/css/base.css">
+<link rel="stylesheet" href="../../common/css/model/conmon_tab.css">
+<link rel="stylesheet" href="../../common/css/model/conmon_table.css">
+<link rel="stylesheet" href="../../css/bszn/bumenshouye.css">
+<script src="../../common/js/plugins/jquery.min.js"></script>
+<script src="../../common/layui/layui.all.js"></script>
+<script src="/common/js/common_data.js?_v=20200723"></script>
+<script src="../../common/js/common_page.js"></script>
+<script src="../../common/js/tools.js"></script>
+<!-- çæäºç»´ç æä»¶ -->
+<script src="/common/js/jquery.qrcode.js"></script>
+<script src="/common/js/utf.js"></script>
+<!-- çæäºç»´ç æä»¶ end -->
+<style>
+  .table_style2 #qzqdList  tr:nth-of-type(2n-1){
+    cursor: pointer;
+  }
+  .table_style2 #qzqdList tr.active_x {
+    background: rgba(238, 246, 255, 0.88);
+  }
+  .table_style2 #qzqdList tr:nth-of-type(2n){
+    display: none;
+  }
+  .table_style2 #qzqdList tr:nth-of-type(2n) > td {
+    padding: 0 30px;
+
+  }
+  .table_style2 #qzqdList tr.active_x .xx_x {
+    border-top: 1px solid #FF5B24;
+  }
+  .xx_x{
+    margin-bottom: 20px;
+  }
+  .xx_x > li {
+    background: #fff;
+    padding: 10px 0;
+    /* height: unset!important; */
+    display: flex;
+    align-items: center;
+  }
+  .xx_x > li> span:first-of-type {
+    position: relative;
+  }
+  .xx_x > li> span:first-of-type::before {
+    position: absolute;
+    content: "";
+    width: 5px;
+    height: 5px;
+    background: #337AB7;
+    border-radius: 50%;
+    top: 50%;
+    left: 10px;
+    transform: translateY(-50%);
+  }
+  .table_style2 #qzqdList .xx_x > li >a {
+    color: #337AB7;
+    margin-right: 20px;
+    position: relative;
+  }
+
+  .table_style2 #qzqdList .xx_x > li >a:hover {
+    color: #FF5B24;
+  }
+  .table_style2 #qzqdList .xx_x > li >.nozxbl_a:hover{
+    color: #D2D6DE;
+  }
+  .table_style2 #qzqdList .xx_x > li >a.disabled {
+    cursor: no-drop;
+    color: #D2D6DE;
+  }
+  .table_style2 #qzqdList .xx_x > li >a:last-of-type::after {
+    background: unset;
+  }
+  .xx_x > li >a::after{
+    position: absolute;
+    content: "";
+    width: 1px;
+    height: 16px;
+    background: #337AB7;
+    top: 50%;
+    transform: translateY(-50%);
+    right: -10px;
+  }
+  .hidden-box5 {
+    width: 250px;
+    padding: 5px;
+    background-color: #fff;
+    box-shadow: 0px -2px 16px 0px rgba(144, 147, 153, 0.32);
+    z-index: 100;
+    position: absolute;
+    right: 200px;
+    top: 32px;
+  }
+  .hidden-box5 .pdlx_x {
+    display: inline-block;
+    width: 48%;
+    height: 30px;
+    line-height: 30px;
+    text-align: center;
+    background-color: #f1f2f3;
+    margin-bottom: 5px;
+    cursor: pointer;
+    color: black;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    padding: 0 5px;
+  }
+  .hidden-box5 .pdlx_x:hover {
+    background-color: #FF5B24;
+    color: white;
+  }
+  .hidden-box5 .pdlx_x.optionSelected{
+    background-color: #FF5B24;
+    color: white;
+  }
+  .qrCode_content{
+    /* display: none; */
+    width: 88px;
+    height: 118px;
+    position: absolute;
+    background: #FFF;
+    top: -118px;
+    right: 4px;
+    z-index: 999;
+    text-align: center;
+    padding: 4px;
+    color: rgba(48, 49, 51, 1);
+    font-size: 12px;
+}   
+  .qrCode_text {
+      width: 80px;
+      /* height: 140px; */
+      background: #FFFFFF;
+      border: 1px dashed #ccc;
+      padding: 1px;
+  }
+.qrCode_content p{
+      line-height: 1;
+      margin: 2px;
+      cursor: context-menu;
+  }
+  .xcweizhi #curdept{
+    color: #fff !important;;
+  }
+
+  /* åºåéæ©å± */
+  .zgc_x {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 200px;
+        background: rgba(0, 0, 0, 0.5);
+        display: none;
+        z-index: 1000;
+    }
+
+    .zgc_x .zgc_model {
+        width: 1040px;
+        min-height: 200px;
+        max-height: 400px;
+        position: fixed;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        background: #fff;
+        padding: 24px 88px;
+        box-shadow: 0px 2px 8px 0px rgba(0, 0, 0, 0.15);
+        border-radius: 2px;
+        overflow-y: auto;
+    }
+
+    .zgc_x .zgc_model h4 {
+        font-weight: 600;
+        color: rgba(48, 49, 51, 1);
+        font-size: 18px;
+        margin-bottom: 20px;
+        line-height: 24px;
+    }
+
+    .zgc_x .zgc_model .area_nav {
+        height: 46px;
+        line-height: 30px;
+        padding-bottom: 14px;
+        border-bottom: 1px dashed rgba(220, 223, 230, 1);
+        ;
+    }
+
+    .zgc_x .zgc_model .area_nav .region_bm {
+        float: left;
+        font-size: 14px;
+        color: rgba(255, 91, 36, 1);
+        position: relative;
+        margin-left: 10px;
+    }
+
+    .zgc_x .zgc_model .area_nav .region_bm::before {
+        content: "ä¸";
+        position: absolute;
+        top: 50%;
+        transform: translateY(-50%);
+        left: -20px;
+        color: #909399;
+    }
+
+    .zgc_x .zgc_model .area_nav .region_item {
+        margin-right: 20px;
+        position: relative;
+        float: left;
+
+    }
+
+    .zgc_x .zgc_model .area_nav .region_item {
+        border: 1px solid rgba(192, 196, 204, 1);
+    }
+
+
+    .zgc_x .zgc_model .area_nav .region_item::after {
+        content: "";
+        background: url(/images/right_jiantou.png) no-repeat;
+        background-size: 100%;
+        width: 4px;
+        height: 8px;
+        position: absolute;
+        top: 50%;
+        right: -14px;
+        transform: translateY(-50%);
+    }
+
+    .zgc_x .zgc_model .area_nav li:last-of-type::after,
+    .zgc_x .zgc_model .area_nav div:last-of-type::after {
+        content: '';
+        background: unset;
+    }
+
+    .zgc_x .zgc_model .area_nav li:last-of-type,
+    .zgc_x .zgc_model .area_nav div:last-of-type {
+        background: rgba(255, 91, 36, 1);
+        border: 1px solid #fff;
+    }
+
+    .zgc_x .zgc_model .area_nav li:last-of-type .region_x,
+    .zgc_x .zgc_model .area_nav div:last-of-type .region_x {
+        color: #fff;
+    }
+
+    .zgc_x .zgc_model .area_nav .region_x {
+        color: #303133;
+        font-weight: 600;
+        font-size: 14px;
+        display: block;
+        padding: 0 10px;
+    }
+
+    .zgc_x .zgc_model .area_nav .region_x.no_select {
+        /* color:#C0C4CC; */
+        color: #303133;
+    }
+
+
+    .zgc_x .zgc_model .areaNavBtn {
+        position: absolute;
+        bottom: 40px;
+        left: 50%;
+        transform: translateX(-50%);
+        height: 40px;
+        background: rgba(255, 91, 36, 1);
+        text-align: center;
+        line-height: 40px;
+        color: #fff;
+        padding: 0 24px;
+    }
+
+    .zgc_x .zgc_model .close_model {
+        position: absolute;
+        top: 24px;
+        right: 24px;
+        width: 18px;
+        height: 18px;
+        background: url(/images/button-close.png) no-repeat;
+        background-size: 100%;
+        cursor: pointer;
+    }
+
+    .zgc_x .zgc_model .region_area {
+        margin-top: 14px;
+        min-height: 20px;
+        margin-bottom: 10px;
+    }
+    .zgc_x .zgc_model h5{
+      margin-bottom: 5px;
+    }
+    .zgc_x .zgc_model .region_area li {
+        float: left;
+        margin-bottom: 4px;
+        line-height: 36px;
+        height: 36px;
+        width: 93px;
+        margin-right: 24px;
+    }
+
+    .zgc_x .zgc_model .region_area li:nth-of-type(7n) {
+        /* margin-right: 0; */
+    }
+
+    .zgc_x .zgc_model .region_area li a {
+        color: #303133;
+        display: block;
+        font-size: 14px;
+        line-height: 36px;
+        white-space: nowrap;
+        text-overflow: ellipsis;
+        overflow: hidden;
+        padding: 0 10px;
+    }
+
+    .zgc_x .zgc_model .region_area li a.no_select {
+        /* color:#C0C4CC; */
+        color: #303133;
+    }
+
+    .zgc_x .zgc_model .region_area li a:hover {
+        color: #FF5B24;
+    }
+
+    .zgc_x .zgc_model>.model_point {
+        display: block;
+        height: 42px;
+        background: rgba(242, 246, 252, 1);
+        color: rgba(144, 147, 153, 1);
+        line-height: 42px;
+        margin: 10px 0 70px;
+        padding-left: 36px;
+        position: relative;
+    }
+
+    .zgc_x .zgc_model>.model_zixun {
+        position: absolute;
+        right: 30px;
+        bottom: 20px;
+        font-size: 14px;
+        line-height: 18px;
+        color: rgba(144, 147, 153, 1);
+    }
+
+    .zgc_x .zgc_model>.model_zixun>a {
+        color: rgba(51, 122, 183, 1);
+    }
+
+    .zgc_x .zgc_model>.model_point::before {
+        position: absolute;
+        content: "";
+        width: 16px;
+        height: 16px;
+        background: url(/images/blue_point.png) no-repeat;
+        background-size: 100%;
+        top: 50%;
+        transform: translateY(-50%);
+        left: 10px;
+    }
+
+
+    .zgc_x .zgc_model .areaNavBtn.areaNavBtn_1.no_select {
+        background: #999;
+        cursor: no-drop;
+    }
+
+    body.show_x {
+        overflow: hidden !important;
+        height: 100%;
+    }
+    .tbsxqd .tb_list {
+        float: left;
+        width: 240px;
+        height: 168px;
+        cursor: pointer;
+        /* background-color: rgb(183, 240, 78); */
+        margin-right: 24px;
+        margin-top: 24px;
+        box-shadow: 0px 2px 6px 0px rgba(0, 0, 0, 0.1);
+    }
+
+    .tbsxqd .tb_list img {
+        width: 240px;
+        height: 96px;
+    }
+
+    .tbsxqd .tb_list .tb_tis {
+        width: 100%;
+        /* margin-top: 12px; */
+        padding: 20px 38px;
+        text-align: center;
+        font-size: 16px;
+        color: #303133;
+    }
+
+    .tbsxqd .tb_list:nth-of-type(4n) {
+        margin-right: 0px;
+    }
+    .list {
+        width: 100%;
+        line-height: 32px;
+        color: #303133;
+        padding-right: 100px;
+        padding-left: 5px;
+        position: relative;
+    }
+
+    .list_text{
+        /* line-height: 20px; */
+        margin-right: 20px;
+    }
+    .list:hover {
+        background: rgba(242, 246, 252, 1);
+        color: #2364D2;
+        cursor: pointer !important;
+    }
+    .list_bszn{
+        position: absolute;
+        top: 0;
+        right: 70px;
+        color: #2364D2;
+    }
+    .list_zxbl {
+        /* float: right; */
+        position: absolute;
+        top: 0;
+        right: 5px;
+        color: #2364D2;
+    }
+    .noclick{
+      color: #ccc;
+      cursor: not-allowed;
+    }
+
+  @media screen and (max-width: 750px) {
+    .qrCode_content{
+      display: none;
+    }
+    .common_header_cearch{
+      top: 0.05rem!important;
+    }
+  }
+
+</style>
+ <!-- PCç«¯CSS -->
+  <link href="/webview/xysWeb/zwgk/qlqd/css/style.css" rel="stylesheet" type="text/css" />
+  <!-- ä¸­ç­å±å¹CSS -->
+  <link href="/webview/xysWeb/zwgk/qlqd/css/style-1024.css"
+      media="screen and (max-width: 1024px) and (min-width: 751px)" rel="stylesheet" />
+  <!-- å°å±CSS -->
+  <link href="/webview/xysWeb/zwgk/qlqd/css/style-750.css" media="screen and (max-width: 750px)" rel="stylesheet" />
+</head>
+<body class="regionChangeNoReload">
+<!-- å¬å±å¤´é¨ -->
+<div id="cm_top"></div>
+<!-- çå¿1040  ç±»å w æ§å¶ -->
+<div class="w">
+  <div class="t2_boxcon rel">
+    <div class="xcweizhi" style="top:-100px;">
+      <p> <img src="../../images/weizhitu.png" alt="" style="width: 20px;"/><span id="curdept" style="color: rgb(0, 51, 101);"></span> </p>
+    </div>
+    <div class="qrCode_content">
+          <div class="qrCode_text">
+          </div>
+          <p>ææºæ«ä¸æ«</p>
+          <p>åäºæä¸æ¥</p>
+      </div>
+    <div>
+      <div class="common_tab3 abs">
+        <ul class="tab_ul2">
+          <li class="selectTag"><a onclick="selectTag('0',this)">é¨é¨äºé¡¹</a></li>
+          <!-- <li class=""><a onclick="selectTag('1',this)">æåæ¸å</a></li> -->
+        </ul>
+      </div>
+      
+      <div class="common_content_tab zong_tagContent">
+        <div class="tagContent selectTag">
+          <h1 class="t2_people_title rel" style="border-bottom: 0px;"> <span>é¨é¨äºé¡¹</span> 
+            <!-- <p class="t2_weizhi abs"> æ´æ¹åäºä½ç½®ï¼<img src="../../images/t2weizhi.jpg" alt="" /> <a href="#">æ©æ½å·Â·ä¸­å±æ©æ½åå®¶æèæèªæ²»å·å§å®£ä¼ é¨&nbsp;<img src="../../images/t2sanjiaoimg.jpg" alt="" /> </a> </p>--> 
+          </h1>
+          <table class="table_style2" border="0" cellspacing="0" cellpadding="0">
+            <thead>
+              <tr>
+                <th style="width: 37%;">å®æ½æ¸å</th>
+                <th style="width: 37%;">ä¸å¡åçé¡¹</th>
+                <!--<th style="width: 12%">å°åº</th>-->
+                <th style="width: 26%;text-align: right;padding-right: 25px;"> <label>
+                    <input type="checkbox" id="isOnline" name="isOnline" value="1" onclick="getItemList()">
+                    å¯å¨çº¿åç </label>
+                </th>
+              </tr>
+            </thead>
+            <tbody id="itemList">
+            </tbody>
+          </table>
+          <div class="paging">
+            <div id="itemListPage" class="pagehtml"></div>
+          </div>
+        </div>
+        <div class="tagContent">
+          <div class="t2_qdfl">
+            <table width="100%" border="0">
+              <tbody>
+                <tr>
+                  <td class="t2_qdfl_title">ä¾ç³è¯·ï¼</td>
+                  <td><p class="t2_qdfl_p" id="sqList"> </p></td>
+                </tr>
+                <tr>
+                  <td class="t2_qdfl_title">ä¾èæï¼</td>
+                  <td><p class="t2_qdfl_p" id="zqList"> </p></td>
+                </tr>
+                <tr>
+                  <td class="t2_qdfl_title">å¬å±æå¡ï¼</td>
+                  <td><p class="t2_qdfl_p" id="ggfwList"> </p></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="t2_qdfl">
+            <table width="100%" border="0">
+              <tbody>
+                <tr>
+                  <td class="t2_qdfl_title">å·²éæ¡ä»¶ï¼</td>
+                  <td><p class="t2_qdfl_tj"> 
+                      <!--é»è®¤æ¾ç¤ºå¨é¨å éä¸­çactive--> 
+                      <a href="javascript:;" class="active" id="typeAll">å¨é¨<span id="typeAllNum"></span></a> <span id="typeSelect"></span> </p></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <table class="table_style2" cellspacing="0" cellpadding="0" border="0">
+            <thead>
+              <tr>
+                <th>å¤§é¡¹åç§°</th>
+                <th>å­é¡¹åç§°</th>
+                <th style="width:20%">é¨é¨</th>
+              </tr>
+            </thead>
+            <tbody id="qzqdList">
+            </tbody>
+          </table>
+          <div class="paging">
+            <div id="qzqdListPage" class="pagehtml" style="width: 100%;"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- èªç¶èµæºåäºé¡¹åç¬å¤çå¼¹æ¡ -->
+<div class="zgc_x">
+  <div class="zgc_model zgc_model_1">
+      <span class="close_model"></span>
+      <div class="tb_chose">
+          <h5 class="h5">è¯·éæ©äºé¡¹</h5>
+          <div class="tb_list">
+
+          </div>
+      </div>
+  </div>
+</div>
+<!-- å¬å±ä¾§è¾¹æ  -->
+<div id="sideEdge"></div>
+<!-- å¬å±åºé¨ -->
+<div id="cm_footer"></div>
+<script type="text/javascript" src="/common/js/encrypt/encryption-web-all.js"></script>
+<script type="text/javascript" src="/common/js/encrypt/indexAESRSA.js"></script>
+<script src="../../common/js/plugins/tab.js"></script> 
+<script src="../../js/bmsy/bmsy.js?v=20211229"></script> 
+<script>
+    //çå¬é¡µé¢æ¯å¦ç¦»å¼
+    window.onbeforeunload=function(e){
+      sessionStorage.removeItem("p_dept_code");
+      sessionStorage.removeItem("p_dept_shortName");
+      sessionStorage.removeItem("p_dept_name");
+    };
+    $(function () {
+        $("#cm_top").load("/common/layout/top/xysHeader.html");
+        $("#cm_footer").load("/common/layout/footer/xysFooter.html");
+        $('#sideEdge').load('/common/layout/toolbar/xysToolbar.html'); //å¼å¥é¡µé¢ä¾§è¾¹æ 
+    });
+</script>
+<script>
+//	$(".t2_qdfl_p a").on('click',function(){ alert("ok");
+//		$(this).addClass("active").siblings().removeClass("active")
+//	})
+//</script>
+</body>
+</html>

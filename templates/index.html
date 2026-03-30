@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>湖北省生态环境政策 AI 助手</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<div class="sidebar">
+  <div class="logo">
+    <div class="logo-icon">鄂</div>
+    <div>
+      <div class="logo-title">政策 AI 助手</div>
+      <div class="logo-sub">湖北省生态环境厅</div>
+    </div>
+  </div>
+  <button class="new-btn" onclick="newChat()">＋ 新对话</button>
+  <div class="sidebar-section">
+    <div class="sidebar-label">快捷问题</div>
+    <ul class="quick-list">
+      <li onclick="quickSend('危险废物跨省转移需要什么材料')">危险废物跨省转移</li>
+      <li onclick="quickSend('辐射安全许可证如何申请')">辐射安全许可证申请</li>
+      <li onclick="quickSend('环境影响评价审批条件')">环评审批条件</li>
+      <li onclick="quickSend('危废经营许可证变更流程')">危废许可证变更流程</li>
+      <li onclick="quickSend('放射源转让需要哪些手续')">放射源转让手续</li>
+    </ul>
+  </div>
+  <div class="sidebar-section">
+    <div class="sidebar-label">政策分类</div>
+    <ul class="quick-list" id="catList"><li style="color:#64748b;font-size:11px">加载中…</li></ul>
+  </div>
+  <div class="sidebar-footer">
+    数据来源：湖北省生态环境厅<br>湖北省政务服务网
+  </div>
+</div>
+
+<div class="main">
+  <div class="topbar">
+    <span class="topbar-title">基于 RAG 的生态环境政策智能问答助手</span>
+    <span class="topbar-badge" id="policyCount">加载中…</span>
+  </div>
+
+  <div class="chat" id="chat">
+    <div class="welcome" id="welcome">
+      <div class="welcome-icon">🌿</div>
+      <div class="welcome-title">湖北省生态环境政策助手</div>
+      <div class="welcome-sub">我可以帮您查询政策申请条件、所需材料、办理流程等信息<br>请直接输入您的问题，或点击下方示例</div>
+      <div class="suggest-grid">
+        <button class="suggest-btn" onclick="quickSend('申请危险废物经营许可证需要什么条件')">
+          <strong>申请条件</strong>危险废物经营许可证需要什么条件？
+        </button>
+        <button class="suggest-btn" onclick="quickSend('危险废物跨省转移需要提交哪些材料')">
+          <strong>申请材料</strong>危险废物跨省转移需要哪些材料？
+        </button>
+        <button class="suggest-btn" onclick="quickSend('辐射安全许可证变更的办理流程是什么')">
+          <strong>办理流程</strong>辐射安全许可证变更怎么办理？
+        </button>
+        <button class="suggest-btn" onclick="quickSend('放射性同位素转让审批如何申请')">
+          <strong>审批申请</strong>放射性同位素转让怎么申请？
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <div class="input-bar">
+    <div class="input-wrap">
+      <textarea id="inputBox" rows="1" placeholder="输入您的政策咨询问题…"
+        onkeydown="handleKey(event)" oninput="autoResize(this)"></textarea>
+      <button class="send-btn" id="sendBtn" onclick="sendMsg()">
+        <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+          <path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/>
+        </svg>
+      </button>
+    </div>
+    <div class="input-hint">Enter 发送 · Shift+Enter 换行</div>
+  </div>
+</div>
+
+<script src="/static/app.js"></script>
+</body>
+</html>
